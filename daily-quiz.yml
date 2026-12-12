@@ -1,0 +1,40 @@
+name: Daily quiz
+
+on:
+  schedule:
+    - cron: "0 15 * * *"   # every day at 15:00 UTC (17:00 in Sofia in winter)
+  workflow_dispatch:        # lets you run it manually with a button
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Create and post the quiz
+        run: python quiz_bot.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          QUIZ_LANGUAGE: English
+
+      - name: Save quiz history (avoids repeats)
+        run: |
+          git config user.name "quiz-bot"
+          git config user.email "quiz-bot@users.noreply.github.com"
+          git add history.json
+          git commit -m "Update quiz history" || echo "Nothing to commit"
+          git push
