@@ -27,5 +27,15 @@
   "lang": "bg",
   "question": "До 50-те години почти всеки банан в магазина е от един сорт, който после изчезва от щандовете. Кой е той?",
   "topic": "Храни и напитки"
+ },
+ {
+  "lang": "en",
+  "question": "Which ancient civilization started the Olympic Games?",
+  "topic": "Ancient civilizations"
+ },
+ {
+  "lang": "bg",
+  "question": "Кой известен учен е отказал предложение да стане президент на Израел?",
+  "topic": "Известни личности"
  }
 ]
