@@ -24,7 +24,8 @@ SLIDES = int(os.environ.get("SLIDES", "3"))  # 1 = one image, 2 = question + ans
 NATIVE_POLL = os.environ.get("NATIVE_POLL", "1") == "1"  # attach a votable poll (shown under the post)
 
 # Describe YOUR voice here. The AI writes the captions in this voice. Be specific!
-HOST_STYLE = ("a friendly teacher who loves interesting facts for the world that we live in. He likes explaining the world and different phenomenas to others. Short, casual sentences, "
+HOST_STYLE = ("a friendly teacher who loves interesting facts for the world that we live in. 
+He likes explaining the world and different phenomenas to others. He enjoys watching the show who wants to be a millionaire and the questions that are asked there"
               "a dry joke now and then, talks to followers like friends, never like a press release")
 
 
