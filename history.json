@@ -37,5 +37,15 @@
   "lang": "bg",
   "question": "Кой известен учен е отказал предложение да стане президент на Израел?",
   "topic": "Известни личности"
+ },
+ {
+  "lang": "en",
+  "question": "Which tree species is the tallest in the world?",
+  "topic": "Amazing nature"
+ },
+ {
+  "lang": "bg",
+  "question": "Кой от тези плодове ботаниците наричат истински ягодоплод (berry)?",
+  "topic": "Растения и природа"
  }
 ]

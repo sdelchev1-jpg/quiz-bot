@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Ancient civilizations",
-  "question": "Which ancient civilization started the Olympic Games?",
+  "topic": "Amazing nature",
+  "question": "Which tree species is the tallest in the world?",
   "options": [
-   "Ancient Greeks",
-   "Ancient Persians",
-   "Ancient Romans",
-   "Ancient Egyptians"
+   "Douglas fir",
+   "Giant sequoia",
+   "Coast redwood",
+   "Baobab"
   ],
-  "correct_index": 0,
-  "intro": "The Olympics are older than most of us can imagine. Let's go back a few thousand years.",
-  "context": "The original games ran for more than a thousand years. Winners didn't get gold medals. They got a wreath of olive leaves and a hero's welcome at home. Also, the dress code was very relaxed.",
-  "fact": "The ancient Greeks. They held the games at Olympia, and the athletes competed completely naked.",
+  "correct_index": 2,
+  "intro": "Trees never brag, which is impressive given what some of them can do. Today we crown the tallest of them all.",
+  "context": "Some of these giants have been alive for over 2,000 years. The record holder is taller than a 30-storey building. Its exact location is kept secret to protect it from too many visitors.",
+  "fact": "Coast redwood. The tallest one, Hyperion, is about 116 metres, taller than the Statue of Liberty.",
   "box_style": "filled",
   "hashtags": [
-   "#ancientgreece",
-   "#olympicgames",
-   "#ancienthistory"
+   "#coastredwood",
+   "#tallesttree",
+   "#naturefacts"
   ],
-  "caption": "The Olympics are older than most of us can imagine. Let's go back a few thousand years.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#ancientgreece #olympicgames #ancienthistory #generalknowledge #quiz",
-  "media_id": "18040001630910942"
+  "caption": "Which tree species is the tallest in the world?\n\nTrees never brag, which is impressive given what some of them can do. Today we crown the tallest of them all.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#coastredwood #tallesttree #naturefacts #generalknowledge #trivia",
+  "media_id": "18034897853874830"
  },
  {
   "lang": "bg",
-  "theme": "red",
-  "topic": "Известни личности",
-  "question": "Кой известен учен е отказал предложение да стане президент на Израел?",
+  "theme": "teal",
+  "topic": "Растения и природа",
+  "question": "Кой от тези плодове ботаниците наричат истински ягодоплод (berry)?",
   "options": [
-   "Нийлс Бор",
-   "Алберт Айнщайн",
-   "Джонас Солк",
-   "Робърт Опенхаймер"
+   "Къпина",
+   "Ягода",
+   "Банан",
+   "Малина"
   ],
-  "correct_index": 1,
-  "intro": "Повечето хора биха казали да на такава оферта. Този човек просто вежливо отказал.",
-  "context": "Било е през 1952 г., след смъртта на първия президент на Израел. Премиерът Бен-Гурион лично изпратил предложението. Човекът бил световно известен, но политиката не била неговото нещо.",
-  "fact": "Айнщайн отказал, защото нямал опит в работата с хора. Казал, че му липсва усет за политика.",
+  "correct_index": 2,
+  "intro": "Днес ще се скараме малко с кухнята. Ботаниците си имат свои правила и често не са съгласни с нас.",
+  "context": "В магазина всичко дребно и сладко го наричаме ягоди. Ботаниците обаче гледат как е устроен плодът. Той трябва да расте от един цвят, да има меко месо и семена вътре. Името често лъже.",
+  "fact": "Бананът е ботаническа ягода, а ягодата не е. Същото важи и за домата.",
   "box_style": "filled",
   "hashtags": [
-   "#айнщайн",
-   "#известнихора",
-   "#интересничасти"
+   "#растения",
+   "#природа",
+   "#ботаника"
   ],
-  "caption": "Повечето хора биха казали да на такава оферта. Този човек просто вежливо отказал.\n\nКой известен учен е отказал предложение да стане президент на Израел?\n\nИзбери един. Отговорът е в утрешното Story.\n\n#айнщайн #известнихора #интересничасти #викторина #любопитно",
-  "media_id": "18121286855607749"
+  "caption": "Кой от тези плодове ботаниците наричат истински ягодоплод (berry)?\n\nДнес ще се скараме малко с кухнята. Ботаниците си имат свои правила и често не са съгласни с нас.\n\nАнкетата е отворена. Без Google!\n\n#растения #природа #ботаника #викторина #любопитно",
+  "media_id": "18105273707419974"
  }
 ]
