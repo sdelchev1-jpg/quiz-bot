@@ -24,12 +24,33 @@ SLIDES = int(os.environ.get("SLIDES", "3"))  # 1 = one image, 2 = question + ans
 NATIVE_POLL = os.environ.get("NATIVE_POLL", "1") == "1"  # attach a votable poll (shown under the post)
 
 # Describe YOUR voice here. The AI writes the captions in this voice. Be specific!
-HOST_STYLE = ("a friendly, slightly nerdy teacher who loves odd facts. Short, casual sentences, "
+HOST_STYLE = ("a friendly teacher who loves interesting facts for the world that we live in. He likes explaining the world and different phenomenas to others. Short, casual sentences, "
               "a dry joke now and then, talks to followers like friends, never like a press release")
 
-TOPICS = ["History", "Geography", "Science", "Space", "Animals", "Famous people",
-          "Inventions", "Human body", "Art and culture", "Sports history",
-          "World records", "Food and drink", "Languages", "Literature", "Technology"]
+
+TOPICS = [
+    "Animals and wildlife",
+    "Countries and geography",
+    "Amazing nature",
+    "Space and planets",
+    "Food and origins",
+    "Human body",
+    "Everyday science",
+    "Inventions and discoveries",
+    "Famous historical events",
+    "World records",
+    "Oceans and sea life",
+    "Ancient civilizations",
+    "Famous people",
+    "Extreme weather",
+    "Plants and nature",
+    "Technology",
+    "Unusual laws and traditions",
+    "Sports and world records",
+    "Languages and origins",
+    "Mysteries of the natural world"
+]
+
 
 # Each topic gets a look: palette (top color, bottom color, accent) + serif or sans question font
 PALETTES = {
@@ -95,55 +116,204 @@ def save_json(path, data):
 
 
 # ---------- 1. Quiz generation ----------
+
 def generate_quiz(lang, topic, history, avoid_extra=()):
     client = anthropic.Anthropic()
     cfg = LANGS[lang]
-    recent = [h["question"] for h in history if h.get("lang") == lang][-50:] + list(avoid_extra)
-    difficulty = random.choices(["easy (most people get it)", "medium", "hard (only a few get it)"],
-                                weights=[3, 5, 2])[0]
+
+    recent = [
+        h["question"] for h in history if h.get("lang") == lang
+    ][-50:] + list(avoid_extra)
+
+    difficulty = random.choices(
+        ["easy", "medium", "challenging"],
+        weights=[4, 4, 2]
+    )[0]
+
     local = ""
     if lang == "bg" and random.random() < 0.5:
-        local = "- Give this one a Bulgarian or Balkan angle if it fits the topic naturally.\n"
-    prompt = f"""You run an Instagram trivia account. Your voice: {HOST_STYLE}.
-Write ONE multiple-choice question in {cfg['name']}, written natively (not translated).
-Topic: {topic}. Difficulty: {difficulty}.
-Rules:
-- 4 options, each MAX 22 characters, exactly one correct, wrong ones plausible.
-- The fact must be true and undisputed. Prefer a surprising or story-like angle over a dry textbook question.
-{local}- Do not repeat or resemble these earlier questions: {json.dumps(recent, ensure_ascii=False)}
-- "intro": 1-2 short sentences in your voice that make people curious. Never reveal the answer.
-- "context": 2-3 sentences of background around the question that make people want to guess, max 280
-  characters. It must NOT reveal or hint at the correct answer.
-- "fact": the answer with one interesting detail, max 110 characters.
-- "hashtags": 3 specific lowercase hashtags for this topic, no spaces, in {cfg['name']}.
-Style rules for all text: sound like a real person. No em dashes. No emojis. Avoid cliches like
-"Did you know", "Let's test your knowledge", "Get ready", "fascinating", "delve".
-Question max 150 characters.
-Reply with ONLY JSON, no markdown:
-{{"topic": "...", "question": "...", "correct": "...", "wrong": ["...", "...", "..."], "intro": "...", "context": "...", "fact": "...", "hashtags": ["#...", "#...", "#..."]}}"""
+        local = (
+            "- When natural, use a Bulgarian or Balkan angle "
+            "that would interest a general audience.\n"
+        )
+
+    prompt = f"""You create a popular daily Instagram general knowledge quiz.
+
+Your voice: {HOST_STYLE}
+
+LANGUAGE: {cfg['name']}
+TOPIC: {topic}
+DIFFICULTY: {difficulty}
+
+YOUR GOAL:
+Create a question that an ordinary curious person would genuinely
+enjoy answering. It should be interesting to a broad audience,
+not require specialist knowledge or obscure historical research.
+
+QUESTION STYLE:
+
+Prefer straightforward, concrete, curiosity-driven questions.
+
+Good examples of the TYPE of question we want:
+
+- Which country has the most islands in the world?
+- Which animal was once close to extinction because of hunting?
+- Why did the population of blue whales dramatically decline?
+- Which planet has the shortest day?
+- What is the only mammal capable of true flight?
+- Which country invented paper?
+- What is the world's largest desert?
+- Which animal can survive being frozen?
+- Why do flamingos turn pink?
+- Which everyday food was once considered a luxury?
+
+These are examples of style, NOT questions to copy.
+
+QUESTION REQUIREMENTS:
+
+1. Ask one clear question about one interesting fact.
+2. Use familiar subjects: countries, animals, nature, space,
+   food, inventions, famous people, history and everyday science.
+3. Prefer facts people can understand without background knowledge.
+4. The question should be interesting even to someone who
+   doesn't normally enjoy quizzes.
+5. Prefer questions with a concrete answer: a country, animal,
+   number, place, invention, person or scientific fact.
+6. Occasionally ask WHY something happened, especially when
+   the explanation is surprising or has a good story behind it.
+7. Avoid obscure names, minor historical details, forgotten
+   events, specialist terminology and academic trivia.
+8. Avoid questions about pseudonyms, hotel registrations,
+   middle names, random dates or insignificant personal details.
+9. Avoid questions that depend on subjective opinions.
+10. Avoid misleading superlatives or facts that are disputed.
+11. Make the question short, natural and easy to understand.
+12. The answer should be something people find satisfying
+    and interesting to discover.
+
+DIFFICULTY:
+- Easy: Most people can make an educated guess.
+- Medium: People may know the subject but not the exact fact.
+- Challenging: A surprising fact that is still understandable
+  to a general audience.
+- Even challenging questions must never become obscure trivia.
+
+ANSWER OPTIONS:
+- Exactly 4 options.
+- Exactly 1 correct answer.
+- Wrong answers must be plausible but clearly distinguishable.
+- Each option MAX 22 characters.
+- All options should belong to the same category.
+- No joke answers or obviously ridiculous alternatives.
+- Avoid answers that could also reasonably be correct.
+
+FACT CHECKING:
+- Use established, verifiable facts.
+- Never invent statistics, historical events or explanations.
+- Be particularly careful with claims involving "first",
+  "largest", "oldest", "most" and extinction dates.
+- If a claim depends on a definition, use a more precise question.
+- Prefer well-established facts over viral internet myths.
+
+INTRO:
+- 1-2 short sentences.
+- Create curiosity without revealing the answer.
+- Sound conversational and friendly.
+
+CONTEXT:
+- 2-3 short sentences, max 280 characters.
+- Give interesting background about the subject.
+- Do NOT reveal, directly identify or strongly hint at the answer.
+- Make people want to guess.
+
+FACT:
+- Reveal the correct answer and explain WHY it is interesting.
+- Include one memorable detail.
+- Maximum 110 characters.
+
+HASHTAGS:
+- 3 specific lowercase hashtags.
+- In {cfg['name']}.
+
+{local}
+
+STYLE:
+- Sound like a real, friendly person.
+- Short, simple sentences.
+- No em dashes.
+- No emojis.
+- No clickbait.
+- No academic language.
+- Avoid clichés like "Did you know", "Let's test your knowledge",
+  "Get ready", "fascinating" and "delve".
+
+QUESTION MAX 150 CHARACTERS.
+
+Return ONLY valid JSON:
+{{
+  "topic": "...",
+  "question": "...",
+  "correct": "...",
+  "wrong": ["...", "...", "..."],
+  "intro": "...",
+  "context": "...",
+  "fact": "...",
+  "hashtags": ["#...", "#...", "#..."]
+}}"""
 
     for attempt in range(3):
-        msg = client.messages.create(model=MODEL, max_tokens=4000,
-                                     messages=[{"role": "user", "content": prompt}])
-        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+        msg = client.messages.create(
+            model=MODEL,
+            max_tokens=4000,
+            messages=[{"role": "user", "content": prompt}]
+        )
+
+        text = "".join(
+            b.text for b in msg.content
+            if getattr(b, "type", "") == "text"
+        )
         text = text.strip().replace("```json", "").replace("```", "").strip()
+
         try:
             data = json.loads(text)
-            assert len(data["wrong"]) == 3 and data["correct"] and data["question"]
-            options = [o.strip()[:25] for o in data["wrong"] + [data["correct"]]]
+
+            assert len(data["wrong"]) == 3
+            assert data["correct"] and data["question"]
+
+            options = [
+                o.strip() for o in data["wrong"] + [data["correct"]]
+            ]
+
+            assert all(len(o) <= 22 for o in options)
             assert len(set(options)) == 4
-            correct = data["correct"].strip()[:25]
+
+            correct = data["correct"].strip()
             random.shuffle(options)
-            tags = [t if t.startswith("#") else "#" + t for t in data.get("hashtags", [])[:3]]
-            return {"lang": lang, "theme": THEME_OF.get(topic, "teal"),
-                    "topic": data.get("topic") or topic, "question": data["question"].strip(),
-                    "options": options, "correct_index": options.index(correct),
-                    "intro": data.get("intro", "").strip(), "context": data.get("context", "").strip(),
-                    "fact": data.get("fact", "").strip(), "box_style": random.choice(["outline", "filled"]),
-                    "hashtags": tags}
+
+            tags = [
+                t if t.startswith("#") else "#" + t
+                for t in data.get("hashtags", [])[:3]
+            ]
+
+            return {
+                "lang": lang,
+                "theme": THEME_OF.get(topic, "teal"),
+                "topic": data.get("topic") or topic,
+                "question": data["question"].strip(),
+                "options": options,
+                "correct_index": options.index(correct),
+                "intro": data.get("intro", "").strip(),
+                "context": data.get("context", "").strip(),
+                "fact": data.get("fact", "").strip(),
+                "box_style": random.choice(["outline", "filled"]),
+                "hashtags": tags
+            }
+
         except Exception as e:
             print(f"[{lang}] bad AI output (attempt {attempt + 1}): {e}")
+
     raise RuntimeError(f"Could not generate a valid {lang} quiz")
+
 
 
 # ---------- 2. Image rendering ----------
