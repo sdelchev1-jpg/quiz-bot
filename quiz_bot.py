@@ -1,7 +1,9 @@
-"""Daily Instagram quiz bot v4 (more personal, less templated).
+"""Daily Instagram quiz bot v5.
 
 One run per day:
-1. An English and a Bulgarian quiz as feed posts with a native 4-option poll.
+1. An English and a Bulgarian quiz, each a carousel post:
+   slide 1 = the question, slide 2 = the 4 answers, slide 3 = the backstory (no spoilers).
+   A native Instagram poll is attached so people can vote.
 2. ONE Story: "new quizzes are up" + yesterday's answers, real poll percentages and a fun fact.
 """
 import hashlib
@@ -18,6 +20,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont
 GRAPH = os.environ.get("IG_GRAPH_URL", "https://graph.facebook.com/v21.0")
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 DRY_RUN = os.environ.get("DRY_RUN") == "1"  # make images only, post nothing
+SLIDES = int(os.environ.get("SLIDES", "3"))  # 1 = one image, 2 = question + answers, 3 = + backstory
+NATIVE_POLL = os.environ.get("NATIVE_POLL", "1") == "1"  # attach a votable poll (shown under the post)
 
 # Describe YOUR voice here. The AI writes the captions in this voice. Be specific!
 HOST_STYLE = ("a friendly, slightly nerdy teacher who loves odd facts. Short, casual sentences, "
@@ -50,6 +54,8 @@ LANGS = {
                     "What's your pick? Poll below 👇"],
            "nopoll": "Drop your answer in the comments: A, B, C or D. Answer is in tomorrow's Story.",
            "right": "{p}% got this right", "fact": "Fact",
+           "swipe": "Swipe for the answers", "pick": "What's your pick?", "story": "Answer in tomorrow's Story",
+           "backstory": "THE BACKSTORY",
            "tags": ["#quiz", "#trivia", "#dailyquiz", "#generalknowledge", "#didyouknow"]},
     "bg": {"name": "Bulgarian", "label": "ДНЕВНА ВИКТОРИНА", "vote": "Гласувай в днешната публикация",
            "title": "Дневна викторина",
@@ -59,6 +65,8 @@ LANGS = {
                     "Кой е твоят избор? Анкетата е отдолу 👇"],
            "nopoll": "Напиши отговора в коментар: A, B, C или D. Отговорът е в утрешното Story.",
            "right": "{p}% познаха", "fact": "Факт",
+           "swipe": "Плъзни за отговорите", "pick": "Кой е твоят избор?", "story": "Отговорът е в утрешното Story",
+           "backstory": "ИСТОРИЯТА ОТЗАД",
            "tags": ["#викторина", "#общакултура", "#любопитно", "#знаешличе", "#quiz"]},
 }
 
@@ -104,18 +112,21 @@ Rules:
 - The fact must be true and undisputed. Prefer a surprising or story-like angle over a dry textbook question.
 {local}- Do not repeat or resemble these earlier questions: {json.dumps(recent, ensure_ascii=False)}
 - "intro": 1-2 short sentences in your voice that make people curious. Never reveal the answer.
+- "context": 2-3 sentences of background around the question that make people want to guess, max 280
+  characters. It must NOT reveal or hint at the correct answer.
 - "fact": the answer with one interesting detail, max 110 characters.
 - "hashtags": 3 specific lowercase hashtags for this topic, no spaces, in {cfg['name']}.
 Style rules for all text: sound like a real person. No em dashes. No emojis. Avoid cliches like
 "Did you know", "Let's test your knowledge", "Get ready", "fascinating", "delve".
 Question max 150 characters.
 Reply with ONLY JSON, no markdown:
-{{"topic": "...", "question": "...", "correct": "...", "wrong": ["...", "...", "..."], "intro": "...", "fact": "...", "hashtags": ["#...", "#...", "#..."]}}"""
+{{"topic": "...", "question": "...", "correct": "...", "wrong": ["...", "...", "..."], "intro": "...", "context": "...", "fact": "...", "hashtags": ["#...", "#...", "#..."]}}"""
 
     for attempt in range(3):
-        msg = client.messages.create(model=MODEL, max_tokens=900, 
+        msg = client.messages.create(model=MODEL, max_tokens=4000,
                                      messages=[{"role": "user", "content": prompt}])
-        text = msg.content[0].text.strip().replace("```json", "").replace("```", "").strip()
+        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+        text = text.strip().replace("```json", "").replace("```", "").strip()
         try:
             data = json.loads(text)
             assert len(data["wrong"]) == 3 and data["correct"] and data["question"]
@@ -127,7 +138,8 @@ Reply with ONLY JSON, no markdown:
             return {"lang": lang, "theme": THEME_OF.get(topic, "teal"),
                     "topic": data.get("topic") or topic, "question": data["question"].strip(),
                     "options": options, "correct_index": options.index(correct),
-                    "intro": data.get("intro", "").strip(), "fact": data.get("fact", "").strip(),
+                    "intro": data.get("intro", "").strip(), "context": data.get("context", "").strip(),
+                    "fact": data.get("fact", "").strip(), "box_style": random.choice(["outline", "filled"]),
                     "hashtags": tags}
         except Exception as e:
             print(f"[{lang}] bad AI output (attempt {attempt + 1}): {e}")
@@ -170,27 +182,30 @@ def background(h, theme):
     return Image.blend(img, grain, 0.05)
 
 
-def render(quiz, path):
-    """Feed image: the question with 4 options."""
-    cfg, theme = LANGS[quiz["lang"]], quiz["theme"]
-    accent = PALETTES[theme][2]
+def slide_base(quiz):
+    theme = quiz["theme"]
     img = background(FEED_H, theme)
-    d = ImageDraw.Draw(img)
-    m, y = 80, 80
+    return img, ImageDraw.Draw(img), PALETTES[theme][2], 80
+
+
+def draw_header(d, quiz, accent, m, y=80):
     d.text((m, y), quiz["topic"].upper()[:28], font=font(SANS_BOLD, 38), fill=accent)
     d.line([(m, y + 58), (m + 90, y + 58)], fill=accent, width=4)
-    d.text((m, y + 75), cfg["label"], font=font(SANS_REG, 28), fill=(215, 215, 225))
-    y += 160
-    q_font = font(SERIF_BOLD if theme in SERIF_THEMES else SANS_BOLD, 56)
-    for line in wrap(d, quiz["question"], q_font, W - 2 * m):
-        d.text((m, y), line, font=q_font, fill="white")
-        y += 72
-    y += 36
-    outline_style = hash(quiz["question"]) % 2 == 0  # two box styles, varies by quiz
-    o_font = font(SANS_BOLD, 38)
+    d.text((m, y + 75), LANGS[quiz["lang"]]["label"], font=font(SANS_REG, 28), fill=(215, 215, 225))
+
+
+def draw_footer(d, text, m):
+    d.text((m, FEED_H - 70), text, font=font(SANS_REG, 28), fill=(215, 215, 225))
+
+
+def question_font(quiz, size):
+    return font(SERIF_BOLD if quiz["theme"] in SERIF_THEMES else SANS_BOLD, size)
+
+
+def draw_options(d, quiz, y, m, accent):
+    theme, o_font, box_h = quiz["theme"], font(SANS_BOLD, 38), 118
     for i, option in enumerate(quiz["options"]):
-        box_h = 118
-        if outline_style:
+        if quiz["box_style"] == "outline":
             d.rounded_rectangle([m, y, W - m, y + box_h], radius=24, outline=accent, width=4)
             text_col, circle_fill, letter_col = "white", accent, PALETTES[theme][0]
         else:
@@ -205,8 +220,76 @@ def render(quiz, path):
             d.text((m + 125, ty), line, font=o_font, fill=text_col)
             ty += 48
         y += box_h + 22
-    d.text((m, FEED_H - 70), cfg["vote"] + "  >", font=font(SANS_REG, 28), fill=(215, 215, 225))
+    return y
+
+
+def render_single(quiz, path):
+    """One image: question + 4 options."""
+    img, d, accent, m = slide_base(quiz)
+    draw_header(d, quiz, accent, m)
+    y, q_font = 240, question_font(quiz, 56)
+    for line in wrap(d, quiz["question"], q_font, W - 2 * m):
+        d.text((m, y), line, font=q_font, fill="white")
+        y += 72
+    draw_options(d, quiz, y + 36, m, accent)
+    draw_footer(d, LANGS[quiz["lang"]]["pick"], m)
     img.save(path, "JPEG", quality=92)
+
+
+def render_question_slide(quiz, path):
+    """Slide 1: just the question, big."""
+    img, d, accent, m = slide_base(quiz)
+    draw_header(d, quiz, accent, m)
+    q_font = question_font(quiz, 76)
+    lines = wrap(d, quiz["question"], q_font, W - 2 * m)
+    y = max(300, (FEED_H - len(lines) * 100) // 2 - 20)
+    for line in lines:
+        d.text((m, y), line, font=q_font, fill="white")
+        y += 100
+    draw_footer(d, LANGS[quiz["lang"]]["swipe"] + "  >", m)
+    img.save(path, "JPEG", quality=92)
+
+
+def render_options_slide(quiz, path):
+    """Slide 2: the 4 answers (the question repeated small so the slide stands on its own)."""
+    img, d, accent, m = slide_base(quiz)
+    draw_header(d, quiz, accent, m)
+    y, q_font = 250, question_font(quiz, 42)
+    for line in wrap(d, quiz["question"], q_font, W - 2 * m)[:3]:
+        d.text((m, y), line, font=q_font, fill="white")
+        y += 56
+    draw_options(d, quiz, max(y + 40, 450), m, accent)
+    draw_footer(d, LANGS[quiz["lang"]]["pick"], m)
+    img.save(path, "JPEG", quality=92)
+
+
+def render_context_slide(quiz, path):
+    """Slide 3: the backstory. Written without giving the answer away."""
+    img, d, accent, m = slide_base(quiz)
+    draw_header(d, quiz, accent, m)
+    cfg = LANGS[quiz["lang"]]
+    d.text((m, 270), cfg["backstory"], font=font(SANS_BOLD, 34), fill=accent)
+    body = font(SERIF_BOLD if quiz["theme"] in SERIF_THEMES else SANS_REG, 44)
+    y = 350
+    for line in wrap(d, quiz["context"], body, W - 2 * m)[:11]:
+        d.text((m, y), line, font=body, fill="white")
+        y += 64
+    draw_footer(d, cfg["story"], m)
+    img.save(path, "JPEG", quality=92)
+
+
+def render_slides(quiz, prefix):
+    """Returns the list of image files for one quiz, depending on SLIDES."""
+    if SLIDES <= 1:
+        render_single(quiz, f"{prefix}_1.jpg")
+        return [f"{prefix}_1.jpg"]
+    render_question_slide(quiz, f"{prefix}_1.jpg")
+    render_options_slide(quiz, f"{prefix}_2.jpg")
+    files = [f"{prefix}_1.jpg", f"{prefix}_2.jpg"]
+    if SLIDES >= 3 and quiz.get("context"):
+        render_context_slide(quiz, f"{prefix}_3.jpg")
+        files.append(f"{prefix}_3.jpg")
+    return files
 
 
 def fetch_poll_percentages(media_id):
@@ -314,16 +397,32 @@ def wait_until_ready(container_id, token):
     raise RuntimeError("Timed out waiting for Instagram to process the media")
 
 
-def publish_container(params):
+def create_container(params):
     ig_id, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
     r = requests.post(f"{GRAPH}/{ig_id}/media", data={**params, "access_token": token}, timeout=60)
     check(r)
     cid = r.json()["id"]
     wait_until_ready(cid, token)
+    return cid
+
+
+def publish_container(params):
+    ig_id, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
+    cid = create_container(params)
     r = requests.post(f"{GRAPH}/{ig_id}/media_publish",
                       data={"creation_id": cid, "access_token": token}, timeout=60)
     check(r)
     return r.json()["id"]
+
+
+def publish_post(image_urls, caption, extra=None):
+    """One image -> single post. Several images -> carousel."""
+    extra = extra or {}
+    if len(image_urls) == 1:
+        return publish_container({"image_url": image_urls[0], "caption": caption, **extra})
+    children = [create_container({"image_url": u, "is_carousel_item": "true"}) for u in image_urls]
+    return publish_container({"media_type": "CAROUSEL", "children": ",".join(children),
+                              "caption": caption, **extra})
 
 
 def build_caption(quiz, with_poll):
@@ -342,14 +441,15 @@ def build_caption(quiz, with_poll):
     return "\n\n".join(p for p in parts if p) + "\n\n" + " ".join(tags)
 
 
-def post_poll(image_url, quiz):
-    poll = {f"option_{'abcd'[i]}": o for i, o in enumerate(quiz["options"])}
-    try:
-        return publish_container({"image_url": image_url, "caption": build_caption(quiz, True),
-                                  "poll_attachment": json.dumps(poll, ensure_ascii=False)})
-    except RuntimeError as e:
-        print(f"Poll was rejected, posting without it. Reason: {e}")
-        return publish_container({"image_url": image_url, "caption": build_caption(quiz, False)})
+def post_quiz(image_urls, quiz):
+    if NATIVE_POLL:
+        poll = {f"option_{'abcd'[i]}": o for i, o in enumerate(quiz["options"])}
+        try:
+            return publish_post(image_urls, quiz["caption"],
+                                {"poll_attachment": json.dumps(poll, ensure_ascii=False)})
+        except RuntimeError as e:
+            print(f"Poll was rejected, posting without it. Reason: {e}")
+    return publish_post(image_urls, build_caption(quiz, False))
 
 
 def post_story(image_url):
@@ -374,12 +474,12 @@ def main():
             quiz = generate_quiz(lang, topic, history, asked)
             asked.append(quiz["question"])
             print(f"[{lang}] {quiz['question']} | {quiz['options']} | correct: {'ABCD'[quiz['correct_index']]}")
-            print(f"[{lang}] caption:\n{build_caption(quiz, True)}\n")
-            feed = f"out/{lang}_feed.jpg"
-            render(quiz, feed)
+            quiz["caption"] = build_caption(quiz, NATIVE_POLL)
+            print(f"[{lang}] caption:\n{quiz['caption']}\n")
+            files = render_slides(quiz, f"out/{lang}")
             if not DRY_RUN:
-                quiz["media_id"] = post_poll(upload_image(feed), quiz)
-                print(f"[{lang}] poll post id:", quiz["media_id"])
+                quiz["media_id"] = post_quiz([upload_image(f) for f in files], quiz)
+                print(f"[{lang}] post id:", quiz["media_id"])
             done.append(quiz)
         except Exception as e:
             print(f"[{lang}] FAILED: {e}")
