@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "lang": "en",
+  "theme": "night",
+  "topic": "Technology",
+  "question": "In 1991, Cambridge researchers set up what became the first webcam. What was it pointed at?",
+  "options": [
+   "A parking lot",
+   "A fish tank",
+   "A coffee pot",
+   "A traffic light"
+  ],
+  "correct_index": 2,
+  "intro": "The very first webcam was not used for video calls or spying on anyone. The reason it exists is wonderfully lazy.",
+  "context": "Researchers in the Cambridge Computer Lab were tired of checking on something down the hall and finding it wasn't worth the walk. So they wired up a camera to a network. Later, strangers around the world tuned in too.",
+  "fact": "A coffee pot. The Trojan Room camera let staff check if any coffee was left before they walked over.",
+  "box_style": "filled",
+  "hashtags": [
+   "#firstwebcam",
+   "#techhistory",
+   "#trojanroomcoffeepot"
+  ],
+  "caption": "The very first webcam was not used for video calls or spying on anyone. The reason it exists is wonderfully lazy.\n\nIn 1991, Cambridge researchers set up what became the first webcam. What was it pointed at?\n\nVote in the poll and tell me tomorrow if you got it.\n\n#firstwebcam #techhistory #trojanroomcoffeepot #quiz #didyouknow",
+  "media_id": "18421683313088957"
+ },
+ {
+  "lang": "bg",
+  "theme": "red",
+  "topic": "Известни личности",
+  "question": "Агата Кристи изчезва за 11 дни през 1926 г. Под кое фамилно име се регистрира в хотел в Харогейт?",
+  "options": [
+   "Мортимър",
+   "Уестмакот",
+   "Милър",
+   "Нийл"
+  ],
+  "correct_index": 3,
+  "intro": "Най-добрата авторка на криминални загадки сама става героиня на една. И досега хората си чешат главите.",
+  "context": "Колата ѝ е намерена изоставена до една дупка в земята. Над хиляда полицаи и хиляди доброволци я търсят, дори със самолет. Артър Конан Дойл занася нейна ръкавица на медиум.",
+  "fact": "Нийл. Така се казвала любовницата на съпруга ѝ Арчи. В хотела се представила за Тереза Нийл от Кейптаун.",
+  "box_style": "outline",
+  "hashtags": [
+   "#агатакристи",
+   "#мистериозниисторий",
+   "#известниличности"
+  ],
+  "caption": "Най-добрата авторка на криминални загадки сама става героиня на една. И досега хората си чешат главите.\n\nАгата Кристи изчезва за 11 дни през 1926 г. Под кое фамилно име се регистрира в хотел в Харогейт?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#агатакристи #мистериозниисторий #известниличности #quiz #общакултура",
+  "media_id": "18656725591012534"
+ }
+]
