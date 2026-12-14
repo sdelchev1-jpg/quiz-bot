@@ -113,7 +113,7 @@ Reply with ONLY JSON, no markdown:
 {{"topic": "...", "question": "...", "correct": "...", "wrong": ["...", "...", "..."], "intro": "...", "fact": "...", "hashtags": ["#...", "#...", "#..."]}}"""
 
     for attempt in range(3):
-        msg = client.messages.create(model=MODEL, max_tokens=900, temperature=1.0,
+        msg = client.messages.create(model=MODEL, max_tokens=900, 
                                      messages=[{"role": "user", "content": prompt}])
         text = msg.content[0].text.strip().replace("```json", "").replace("```", "").strip()
         try:
