@@ -1,50 +1,50 @@
 [
  {
   "lang": "en",
-  "theme": "night",
-  "topic": "Technology",
-  "question": "In 1991, Cambridge researchers set up what became the first webcam. What was it pointed at?",
+  "theme": "teal",
+  "topic": "World records",
+  "question": "John Isner and Nicolas Mahut played the longest pro tennis match ever at Wimbledon 2010. How long did it last?",
   "options": [
-   "A parking lot",
-   "A fish tank",
-   "A coffee pot",
-   "A traffic light"
+   "7 hours, 12 minutes",
+   "13 hours, 40 minutes",
+   "11 hours, 5 minutes",
+   "9 hours, 38 minutes"
   ],
   "correct_index": 2,
-  "intro": "The very first webcam was not used for video calls or spying on anyone. The reason it exists is wonderfully lazy.",
-  "context": "Researchers in the Cambridge Computer Lab were tired of checking on something down the hall and finding it wasn't worth the walk. So they wired up a camera to a network. Later, strangers around the world tuned in too.",
-  "fact": "A coffee pot. The Trojan Room camera let staff check if any coffee was left before they walked over.",
-  "box_style": "filled",
+  "intro": "Some records happen because someone is brilliant. This one happened because two people just refused to lose.",
+  "context": "It was only a first-round match, the kind you forget by Friday. Darkness stopped play twice. The scoreboard crashed before the players did, and the umpire basically kept score from memory.",
+  "fact": "11 hours, 5 minutes over three days. The final set alone ended 70-68 to Isner.",
+  "box_style": "outline",
   "hashtags": [
-   "#firstwebcam",
-   "#techhistory",
-   "#trojanroomcoffeepot"
+   "#wimbledon2010",
+   "#longesttennismatch",
+   "#worldrecordtrivia"
   ],
-  "caption": "The very first webcam was not used for video calls or spying on anyone. The reason it exists is wonderfully lazy.\n\nIn 1991, Cambridge researchers set up what became the first webcam. What was it pointed at?\n\nVote in the poll and tell me tomorrow if you got it.\n\n#firstwebcam #techhistory #trojanroomcoffeepot #quiz #didyouknow",
-  "media_id": "18421683313088957"
+  "caption": "Some records happen because someone is brilliant. This one happened because two people just refused to lose.\n\nPick one. Answer is in tomorrow's Story.\n\n#wimbledon2010 #longesttennismatch #worldrecordtrivia #didyouknow #dailyquiz",
+  "media_id": "18115578644240389"
  },
  {
   "lang": "bg",
-  "theme": "red",
-  "topic": "Известни личности",
-  "question": "Агата Кристи изчезва за 11 дни през 1926 г. Под кое фамилно име се регистрира в хотел в Харогейт?",
+  "theme": "teal",
+  "topic": "Храни и напитки",
+  "question": "До 50-те години почти всеки банан в магазина е от един сорт, който после изчезва от щандовете. Кой е той?",
   "options": [
-   "Мортимър",
-   "Уестмакот",
-   "Милър",
-   "Нийл"
+   "Кавендиш",
+   "Червен банан",
+   "Лейди Фингър",
+   "Гро Мишел"
   ],
   "correct_index": 3,
-  "intro": "Най-добрата авторка на криминални загадки сама става героиня на една. И досега хората си чешат главите.",
-  "context": "Колата ѝ е намерена изоставена до една дупка в земята. Над хиляда полицаи и хиляди доброволци я търсят, дори със самолет. Артър Конан Дойл занася нейна ръкавица на медиум.",
-  "fact": "Нийл. Така се казвала любовницата на съпруга ѝ Арчи. В хотела се представила за Тереза Нийл от Кейптаун.",
+  "intro": "Бананът в хладилника ти е дубльор. Истинската звезда е излязла от сцената преди десетилетия.",
+  "context": "Гъбична болест, наречена Панамска болест, помита плантации в Централна и Южна Америка. Производителите не намират лек навреме и сортът почти изчезва от търговията.",
+  "fact": "Гро Мишел. Казват, че е бил по-сладък и с по-дебела кора, а днешният Кавендиш го замества.",
   "box_style": "outline",
   "hashtags": [
-   "#агатакристи",
-   "#мистериозниисторий",
-   "#известниличности"
+   "#банани",
+   "#громишел",
+   "#храналюбопитно"
   ],
-  "caption": "Най-добрата авторка на криминални загадки сама става героиня на една. И досега хората си чешат главите.\n\nАгата Кристи изчезва за 11 дни през 1926 г. Под кое фамилно име се регистрира в хотел в Харогейт?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#агатакристи #мистериозниисторий #известниличности #quiz #общакултура",
-  "media_id": "18656725591012534"
+  "caption": "До 50-те години почти всеки банан в магазина е от един сорт, който после изчезва от щандовете. Кой е той?\n\nБананът в хладилника ти е дубльор. Истинската звезда е излязла от сцената преди десетилетия.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#банани #громишел #храналюбопитно #quiz #любопитно",
+  "media_id": "18146186050615683"
  }
 ]
