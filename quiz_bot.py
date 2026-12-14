@@ -1,4 +1,9 @@
-"""Daily Instagram quiz bot: AI writes a quiz -> images -> Cloudinary -> Instagram carousel."""
+"""Daily Instagram quiz bot v3.
+
+One run per day:
+1. Posts an English and a Bulgarian quiz as feed posts with a native 4-option poll.
+2. Posts ONE Story: "new quizzes are up" + yesterday's answers (correct = green, wrong = red).
+"""
 import hashlib
 import json
 import os
@@ -10,71 +15,84 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 
 # ---------- Settings ----------
-GRAPH = "https://graph.facebook.com/v21.0"
+GRAPH = os.environ.get("IG_GRAPH_URL", "https://graph.facebook.com/v21.0")
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
-LANGUAGE = os.environ.get("QUIZ_LANGUAGE", "English")
-DRY_RUN = os.environ.get("DRY_RUN") == "1"  # generate images only, don't post
+DRY_RUN = os.environ.get("DRY_RUN") == "1"  # make images only, post nothing
 
 TOPICS = ["History", "Geography", "Science", "Space", "Animals", "Famous people",
           "Inventions", "Human body", "Art and culture", "Sports history",
           "World records", "Food and drink", "Languages", "Literature", "Technology"]
 
-HASHTAGS = "#quiz #trivia #dailyquiz #history #geography #facts #didyouknow #generalknowledge"
+LANGS = {
+    "en": {"name": "English", "label": "DAILY QUIZ", "vote": "Vote in today's post",
+           "answer": "THE ANSWER", "title": "Daily Quiz",
+           "cta": "Vote in the poll 👆 The answer is revealed in tomorrow's Story!",
+           "nopoll": "Comment your answer: A, B, C or D 👇 The answer is revealed in tomorrow's Story!",
+           "tags": "#quiz #trivia #dailyquiz #didyouknow #generalknowledge #facts"},
+    "bg": {"name": "Bulgarian", "label": "ДНЕВНА ВИКТОРИНА", "vote": "Гласувай в днешната публикация",
+           "answer": "ОТГОВОРЪТ", "title": "Дневна викторина",
+           "cta": "Гласувай в анкетата 👆 Отговорът ще е в утрешното Story!",
+           "nopoll": "Напиши отговора си: A, B, C или D 👇 Отговорът ще е в утрешното Story!",
+           "tags": "#викторина #общакултура #знаеш_ли_че #любопитно #българия #quiz"},
+}
 
 HISTORY_FILE = "history.json"
+PENDING_FILE = "pending.json"
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-W, H = 1080, 1350  # 4:5 portrait, the best size for the feed
+W = 1080
+FEED_H, STORY_H = 1350, 1920
 
 
-# ---------- 1. Quiz generation ----------
-def load_history():
+# ---------- JSON helpers ----------
+def load_json(path):
     try:
-        with open(HISTORY_FILE, encoding="utf-8") as f:
+        with open(path, encoding="utf-8") as f:
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         return []
 
 
-def save_history(history):
-    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
-        json.dump(history[-300:], f, ensure_ascii=False, indent=1)
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
 
 
-def generate_quiz(history):
+# ---------- 1. Quiz generation ----------
+def generate_quiz(lang, topic, history, avoid_extra=()):
     client = anthropic.Anthropic()
-    topic = random.choice(TOPICS)
-    recent = [h["question"] for h in history[-60:]]
+    cfg = LANGS[lang]
+    recent = [h["question"] for h in history if h.get("lang") == lang][-50:] + list(avoid_extra)
     prompt = f"""Create ONE multiple-choice trivia question for an Instagram quiz.
 Topic: {topic}
-Language: {LANGUAGE}
+Write everything natively in {cfg['name']} (not a translation of an English quiz).
 Difficulty: medium (interesting, not trivial, not obscure).
 Rules:
-- Exactly 4 answer options, short (max 40 characters each), only one correct.
-- The wrong answers must be plausible. The fact must be verifiable and undisputed.
-- Do not repeat or closely resemble these earlier questions: {json.dumps(recent, ensure_ascii=False)}
+- Exactly 4 answer options, each MAX 22 characters, only one correct, wrong ones plausible.
+- The fact must be verifiable and undisputed.
+- Do not repeat or resemble these earlier questions: {json.dumps(recent, ensure_ascii=False)}
 - Question max 150 characters. Explanation: 1-2 sentences, max 200 characters.
 Reply with ONLY JSON, no markdown:
 {{"topic": "...", "question": "...", "correct": "...", "wrong": ["...", "...", "..."], "explanation": "..."}}"""
 
     for attempt in range(3):
-        msg = client.messages.create(
-            model=MODEL, max_tokens=800,
-            messages=[{"role": "user", "content": prompt}],
-        )
+        msg = client.messages.create(model=MODEL, max_tokens=800,
+                                     messages=[{"role": "user", "content": prompt}])
         text = msg.content[0].text.strip().replace("```json", "").replace("```", "").strip()
         try:
             data = json.loads(text)
             assert len(data["wrong"]) == 3 and data["correct"] and data["question"]
-            options = data["wrong"] + [data["correct"]]
-            random.shuffle(options)  # random position of the right answer
-            data["options"] = options
-            data["correct_index"] = options.index(data["correct"])
-            data["topic"] = data.get("topic") or topic
-            return data
+            options = [o.strip()[:25] for o in data["wrong"] + [data["correct"]]]
+            assert len(set(options)) == 4
+            correct = data["correct"].strip()[:25]
+            random.shuffle(options)
+            return {"lang": lang, "topic": data.get("topic") or topic,
+                    "question": data["question"].strip(), "options": options,
+                    "correct_index": options.index(correct),
+                    "explanation": data.get("explanation", "").strip()}
         except Exception as e:
-            print(f"Bad AI output (attempt {attempt + 1}): {e}")
-    raise RuntimeError("Could not generate a valid quiz")
+            print(f"[{lang}] bad AI output (attempt {attempt + 1}): {e}")
+    raise RuntimeError(f"Could not generate a valid {lang} quiz")
 
 
 # ---------- 2. Image rendering ----------
@@ -89,77 +107,90 @@ def wrap(draw, text, fnt, max_width):
         if draw.textlength(test, font=fnt) <= max_width:
             line = test
         else:
-            lines.append(line)
+            if line:
+                lines.append(line)
             line = word
     if line:
         lines.append(line)
     return lines
 
 
-def gradient_background():
-    img = Image.new("RGB", (W, H))
+def background(h):
+    img = Image.new("RGB", (W, h))
     px = ImageDraw.Draw(img)
     top, bottom = (28, 25, 77), (88, 44, 140)
-    for y in range(H):
-        t = y / H
-        color = tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3))
-        px.line([(0, y), (W, y)], fill=color)
+    for y in range(h):
+        t = y / h
+        px.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3)))
     return img
 
 
-def draw_lines(draw, lines, fnt, x, y, fill, spacing=14):
-    for line in lines:
-        draw.text((x, y), line, font=fnt, fill=fill)
-        y += fnt.size + spacing
-    return y
-
-
-def render_question(quiz, path):
-    img = gradient_background()
+def render(quiz, path):
+    """Feed image: the question with 4 options."""
+    cfg = LANGS[quiz["lang"]]
+    img = background(FEED_H)
     d = ImageDraw.Draw(img)
-    margin = 80
-    d.text((margin, 80), quiz["topic"].upper(), font=font(FONT_BOLD, 40), fill=(255, 205, 80))
-    d.text((margin, 135), "DAILY QUIZ", font=font(FONT_REG, 30), fill=(200, 200, 230))
-
-    q_font = font(FONT_BOLD, 56)
-    y = draw_lines(d, wrap(d, quiz["question"], q_font, W - 2 * margin), q_font, margin, 240, "white", 16)
-
-    y = max(y + 50, 640)
-    o_font = font(FONT_BOLD, 40)
+    m, y = 80, 80
+    d.text((m, y), quiz["topic"].upper()[:28], font=font(FONT_BOLD, 40), fill=(255, 205, 80))
+    d.text((m, y + 55), cfg["label"], font=font(FONT_REG, 30), fill=(200, 200, 230))
+    y += 140
+    q_font = font(FONT_BOLD, 54)
+    for line in wrap(d, quiz["question"], q_font, W - 2 * m):
+        d.text((m, y), line, font=q_font, fill="white")
+        y += 70
+    y += 40
+    o_font = font(FONT_BOLD, 38)
     box_h = 120
     for i, option in enumerate(quiz["options"]):
-        top = y + i * (box_h + 24)
-        d.rounded_rectangle([margin, top, W - margin, top + box_h], radius=28,
-                            fill=(255, 255, 255), outline=(255, 205, 80), width=3)
-        d.ellipse([margin + 22, top + 22, margin + 98, top + 98], fill=(88, 44, 140))
+        d.rounded_rectangle([m, y, W - m, y + box_h], radius=28, fill=(255, 255, 255),
+                            outline=(255, 205, 80), width=3)
+        d.ellipse([m + 22, y + 22, m + 98, y + 98], fill=(88, 44, 140))
         letter = "ABCD"[i]
-        lw = d.textlength(letter, font=o_font)
-        d.text((margin + 60 - lw / 2, top + 36), letter, font=o_font, fill="white")
-        lines = wrap(d, option, o_font, W - 2 * margin - 160)[:2]
-        ty = top + (box_h - (len(lines) * 52)) // 2
+        d.text((m + 60 - d.textlength(letter, font=o_font) / 2, y + 36), letter, font=o_font, fill="white")
+        lines = wrap(d, option, o_font, W - 2 * m - 160)[:2]
+        ty = y + (box_h - len(lines) * 48) // 2
         for line in lines:
-            d.text((margin + 125, ty), line, font=o_font, fill=(28, 25, 77))
-            ty += 52
-    d.text((margin, H - 70), "Swipe for the answer  >", font=font(FONT_REG, 30), fill=(200, 200, 230))
+            d.text((m + 125, ty), line, font=o_font, fill=(28, 25, 77))
+            ty += 48
+        y += box_h + 24
+    d.text((m, FEED_H - 70), cfg["vote"] + "  >", font=font(FONT_REG, 30), fill=(200, 200, 230))
     img.save(path, "JPEG", quality=92)
 
 
-def render_answer(quiz, path):
-    img = gradient_background()
+def render_story(yesterday, path):
+    """The daily Story: reminder + yesterday's answers (green = correct, red = wrong)."""
+    img = background(STORY_H)
     d = ImageDraw.Draw(img)
-    margin = 80
-    d.text((margin, 100), "THE ANSWER", font=font(FONT_BOLD, 44), fill=(255, 205, 80))
+    m, y = 80, 230  # top 230px is covered by Story UI
+    d.text((m, y), "NEW QUIZZES ARE UP!", font=font(FONT_BOLD, 60), fill="white")
+    d.text((m, y + 85), "Новите викторини са тук!", font=font(FONT_BOLD, 50), fill=(255, 205, 80))
+    sub = font(FONT_REG, 32)
+    d.text((m, y + 160), "Vote in today's posts  ↑", font=sub, fill=(200, 200, 230))
+    d.text((m, y + 205), "Гласувай в днешните публикации  ↑", font=sub, fill=(200, 200, 230))
+    y += 310
 
-    letter = "ABCD"[quiz["correct_index"]]
-    a_font = font(FONT_BOLD, 64)
-    d.rounded_rectangle([margin, 220, W - margin, 560], radius=36, fill=(46, 160, 90))
-    d.text((margin + 40, 250), f"{letter}", font=font(FONT_BOLD, 110), fill="white")
-    draw_lines(d, wrap(d, quiz["correct"], a_font, W - 2 * margin - 80)[:3], a_font,
-               margin + 40, 390, "white", 10)
-
-    e_font = font(FONT_REG, 44)
-    draw_lines(d, wrap(d, quiz["explanation"], e_font, W - 2 * margin), e_font, margin, 650, "white", 18)
-    d.text((margin, H - 120), "Follow for a new quiz every day!", font=font(FONT_BOLD, 36), fill=(255, 205, 80))
+    if yesterday:
+        d.text((m, y), "YESTERDAY'S ANSWERS · ОТГОВОРИ ОТ ВЧЕРА", font=font(FONT_BOLD, 28), fill=(255, 205, 80))
+        y += 60
+        q_font, o_font = font(FONT_BOLD, 34), font(FONT_BOLD, 30)
+        for quiz in yesterday:
+            lines = wrap(d, quiz["question"], q_font, W - 2 * m)
+            if len(lines) > 3:
+                lines = lines[:3]
+                lines[-1] = lines[-1].rstrip(" ,.;:") + "…"
+            for line in lines:
+                d.text((m, y), line, font=q_font, fill="white")
+                y += 44
+            y += 10
+            for i, option in enumerate(quiz["options"]):
+                ok = i == quiz["correct_index"]
+                fill = (46, 160, 90) if ok else (200, 60, 70)
+                d.rounded_rectangle([m, y, W - m, y + 58], radius=16, fill=fill)
+                d.text((m + 24, y + 11), "ABCD"[i], font=o_font, fill="white")
+                d.text((m + 80, y + 11), option, font=o_font, fill="white")
+                d.text((W - m - 60, y + 8), "✓" if ok else "✗", font=font(FONT_BOLD, 40), fill="white")
+                y += 68
+            y += 30
     img.save(path, "JPEG", quality=92)
 
 
@@ -198,59 +229,76 @@ def wait_until_ready(container_id, token):
     raise RuntimeError("Timed out waiting for Instagram to process the media")
 
 
-def post_carousel(image_urls, caption):
-    ig_id = os.environ["IG_USER_ID"]
-    token = os.environ["IG_ACCESS_TOKEN"]
-
-    children = []
-    for url in image_urls:
-        r = requests.post(f"{GRAPH}/{ig_id}/media",
-                          data={"image_url": url, "is_carousel_item": "true", "access_token": token},
-                          timeout=60)
-        check(r)
-        children.append(r.json()["id"])
-    for cid in children:
-        wait_until_ready(cid, token)
-
-    r = requests.post(f"{GRAPH}/{ig_id}/media",
-                      data={"media_type": "CAROUSEL", "children": ",".join(children),
-                            "caption": caption, "access_token": token}, timeout=60)
+def publish_container(params):
+    ig_id, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
+    r = requests.post(f"{GRAPH}/{ig_id}/media", data={**params, "access_token": token}, timeout=60)
     check(r)
-    carousel_id = r.json()["id"]
-    wait_until_ready(carousel_id, token)
-
+    cid = r.json()["id"]
+    wait_until_ready(cid, token)
     r = requests.post(f"{GRAPH}/{ig_id}/media_publish",
-                      data={"creation_id": carousel_id, "access_token": token}, timeout=60)
+                      data={"creation_id": cid, "access_token": token}, timeout=60)
     check(r)
     return r.json()["id"]
 
 
-# ---------- Main ----------
+def post_poll(image_url, quiz):
+    cfg = LANGS[quiz["lang"]]
+    caption_head = f"🧠 {cfg['title']}: {quiz['topic']}\n\n{quiz['question']}\n\n"
+    poll = {f"option_{'abcd'[i]}": o for i, o in enumerate(quiz["options"])}
+    try:
+        return publish_container({
+            "image_url": image_url,
+            "caption": f"{caption_head}{cfg['cta']}\n\n{cfg['tags']}",
+            "poll_attachment": json.dumps(poll, ensure_ascii=False)})
+    except RuntimeError as e:
+        print(f"Poll was rejected, posting without it. Reason: {e}")
+        return publish_container({
+            "image_url": image_url,
+            "caption": f"{caption_head}{cfg['nopoll']}\n\n{cfg['tags']}"})
+
+
+def post_story(image_url):
+    return publish_container({"image_url": image_url, "media_type": "STORIES"})
+
+
+# ---------- Daily run ----------
 def main():
-    history = load_history()
-    quiz = generate_quiz(history)
-    print("Question:", quiz["question"])
-    print("Options:", quiz["options"], "| correct:", "ABCD"[quiz["correct_index"]])
-
+    history = load_json(HISTORY_FILE)
+    yesterday = load_json(PENDING_FILE)  # quizzes posted in the previous run
+    topics = random.sample(TOPICS, 2)
     os.makedirs("out", exist_ok=True)
-    q_path, a_path = "out/question.jpg", "out/answer.jpg"
-    render_question(quiz, q_path)
-    render_answer(quiz, a_path)
+    done, errors, asked = [], [], []
 
-    if DRY_RUN:
-        print("DRY RUN: images saved in out/, nothing posted.")
-        return
+    for lang, topic in zip(LANGS, topics):
+        try:
+            quiz = generate_quiz(lang, topic, history, asked)
+            asked.append(quiz["question"])
+            print(f"[{lang}] {quiz['question']} | {quiz['options']} | correct: {'ABCD'[quiz['correct_index']]}")
+            feed = f"out/{lang}_feed.jpg"
+            render(quiz, feed)
+            if not DRY_RUN:
+                print(f"[{lang}] poll post id:", post_poll(upload_image(feed), quiz))
+            done.append(quiz)
+        except Exception as e:
+            print(f"[{lang}] FAILED: {e}")
+            errors.append(str(e))
 
-    urls = [upload_image(q_path), upload_image(a_path)]
-    caption = (f"🧠 Daily Quiz: {quiz['topic']}\n\n{quiz['question']}\n\n"
-               "Think you know it? Comment your answer (A, B, C or D) 👇\n"
-               "Swipe to see the correct answer ➡️\n\n"
-               f"{HASHTAGS}")
-    media_id = post_carousel(urls, caption)
-    print("Published! Media id:", media_id)
+    try:
+        render_story(yesterday, "out/story.jpg")
+        if DRY_RUN:
+            print("DRY RUN: images saved in out/, nothing posted.")
+        elif done:
+            print("story id:", post_story(upload_image("out/story.jpg")))
+    except Exception as e:
+        print(f"[story] FAILED: {e}")
+        errors.append(str(e))
 
-    history.append({"question": quiz["question"], "topic": quiz["topic"]})
-    save_history(history)
+    if not DRY_RUN:
+        save_json(PENDING_FILE, done)  # tomorrow's Story shows these answers
+        history += [{"lang": q["lang"], "question": q["question"], "topic": q["topic"]} for q in done]
+        save_json(HISTORY_FILE, history[-400:])
+    if errors:
+        raise RuntimeError("; ".join(errors))
 
 
 if __name__ == "__main__":
