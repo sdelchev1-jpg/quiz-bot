@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Amazing nature",
-  "question": "Which tree species is the tallest in the world?",
+  "topic": "Food and origins",
+  "question": "Fortune cookies are a Chinese restaurant classic, but the modern version was developed in which country?",
   "options": [
-   "Douglas fir",
-   "Giant sequoia",
-   "Coast redwood",
-   "Baobab"
+   "Singapore",
+   "United States",
+   "Japan",
+   "China"
   ],
-  "correct_index": 2,
-  "intro": "Trees never brag, which is impressive given what some of them can do. Today we crown the tallest of them all.",
-  "context": "Some of these giants have been alive for over 2,000 years. The record holder is taller than a 30-storey building. Its exact location is kept secret to protect it from too many visitors.",
-  "fact": "Coast redwood. The tallest one, Hyperion, is about 116 metres, taller than the Statue of Liberty.",
+  "correct_index": 1,
+  "intro": "Let's talk about the little cookie that ends almost every takeaway meal. Its story is not quite what the menu suggests.",
+  "context": "Fortune cookies are handed out in Chinese restaurants around the world. Yet if you ask for one in a restaurant in rural China, you will probably get a confused look. So where did this crunchy fortune-teller really grow up?",
+  "fact": "The United States. Japanese immigrants in California were making them by the early 1900s.",
   "box_style": "filled",
   "hashtags": [
-   "#coastredwood",
-   "#tallesttree",
-   "#naturefacts"
+   "#fortunecookie",
+   "#foodorigins",
+   "#foodhistory"
   ],
-  "caption": "Which tree species is the tallest in the world?\n\nTrees never brag, which is impressive given what some of them can do. Today we crown the tallest of them all.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#coastredwood #tallesttree #naturefacts #generalknowledge #trivia",
-  "media_id": "18034897853874830"
+  "caption": "Let's talk about the little cookie that ends almost every takeaway meal. Its story is not quite what the menu suggests.\n\nPick one. Answer is in tomorrow's Story.\n\n#fortunecookie #foodorigins #foodhistory #trivia #generalknowledge",
+  "media_id": "18142937926651898"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Растения и природа",
-  "question": "Кой от тези плодове ботаниците наричат истински ягодоплод (berry)?",
+  "topic": "Известни исторически събития",
+  "question": "Защо на 9 ноември 1989 г. граничните пунктове на Берлинската стена изведнъж се отворили?",
   "options": [
-   "Къпина",
-   "Ягода",
-   "Банан",
-   "Малина"
+   "Решение на ООН",
+   "Заповед от Москва",
+   "Грешка на говорител",
+   "Военен преврат"
   ],
   "correct_index": 2,
-  "intro": "Днес ще се скараме малко с кухнята. Ботаниците си имат свои правила и често не са съгласни с нас.",
-  "context": "В магазина всичко дребно и сладко го наричаме ягоди. Ботаниците обаче гледат как е устроен плодът. Той трябва да расте от един цвят, да има меко месо и семена вътре. Името често лъже.",
-  "fact": "Бананът е ботаническа ягода, а ягодата не е. Същото важи и за домата.",
-  "box_style": "filled",
+  "intro": "Някои от най-големите събития в историята започват съвсем неочаквано. Това е едно от тях, а причината е почти смешна.",
+  "context": "Стената делила Берлин над 28 години. Онази вечер почти никой във властта не очаквал, че ще се отвори. Всичко се случило за броени часове.",
+  "fact": "Говорител сбъркал на пресконференция и казал, че новите правила важат веднага. Хората му повярвали.",
+  "box_style": "outline",
   "hashtags": [
-   "#растения",
-   "#природа",
-   "#ботаника"
+   "#берлинскастена",
+   "#история",
+   "#общакултура"
   ],
-  "caption": "Кой от тези плодове ботаниците наричат истински ягодоплод (berry)?\n\nДнес ще се скараме малко с кухнята. Ботаниците си имат свои правила и често не са съгласни с нас.\n\nАнкетата е отворена. Без Google!\n\n#растения #природа #ботаника #викторина #любопитно",
-  "media_id": "18105273707419974"
+  "caption": "Някои от най-големите събития в историята започват съвсем неочаквано. Това е едно от тях, а причината е почти смешна.\n\nЗащо на 9 ноември 1989 г. граничните пунктове на Берлинската стена изведнъж се отворили?\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#берлинскастена #история #общакултура #общакултура #викторина",
+  "media_id": "18100572005663204"
  }
 ]

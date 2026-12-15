@@ -47,5 +47,15 @@
   "lang": "bg",
   "question": "Кой от тези плодове ботаниците наричат истински ягодоплод (berry)?",
   "topic": "Растения и природа"
+ },
+ {
+  "lang": "en",
+  "question": "Fortune cookies are a Chinese restaurant classic, but the modern version was developed in which country?",
+  "topic": "Food and origins"
+ },
+ {
+  "lang": "bg",
+  "question": "Защо на 9 ноември 1989 г. граничните пунктове на Берлинската стена изведнъж се отворили?",
+  "topic": "Известни исторически събития"
  }
 ]
