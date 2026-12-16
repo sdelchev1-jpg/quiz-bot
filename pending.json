@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Food and origins",
-  "question": "Fortune cookies are a Chinese restaurant classic, but the modern version was developed in which country?",
+  "topic": "Mysteries of the natural world",
+  "question": "Which animal that is not a primate has fingerprints almost identical to a human's?",
   "options": [
-   "Singapore",
-   "United States",
-   "Japan",
-   "China"
+   "Wombat",
+   "Koala",
+   "Panda",
+   "Sloth"
   ],
   "correct_index": 1,
-  "intro": "Let's talk about the little cookie that ends almost every takeaway meal. Its story is not quite what the menu suggests.",
-  "context": "Fortune cookies are handed out in Chinese restaurants around the world. Yet if you ask for one in a restaurant in rural China, you will probably get a confused look. So where did this crunchy fortune-teller really grow up?",
-  "fact": "The United States. Japanese immigrants in California were making them by the early 1900s.",
-  "box_style": "filled",
+  "intro": "Here is one for anyone who loves a good crime show. Nature has its own version of the perfect copycat.",
+  "context": "Fingerprints help animals grip things, and a few climbers have them. Most look quite different from ours. But one animal's prints are so similar to ours that experts could mix them up.",
+  "fact": "Koalas! Their prints look so much like ours that even under a microscope they are hard to tell apart.",
+  "box_style": "outline",
   "hashtags": [
-   "#fortunecookie",
-   "#foodorigins",
-   "#foodhistory"
+   "#koalafacts",
+   "#animalmysteries",
+   "#naturetrivia"
   ],
-  "caption": "Let's talk about the little cookie that ends almost every takeaway meal. Its story is not quite what the menu suggests.\n\nPick one. Answer is in tomorrow's Story.\n\n#fortunecookie #foodorigins #foodhistory #trivia #generalknowledge",
-  "media_id": "18142937926651898"
+  "caption": "Which animal that is not a primate has fingerprints almost identical to a human's?\n\nHere is one for anyone who loves a good crime show. Nature has its own version of the perfect copycat.\n\nPick one. Answer is in tomorrow's Story.\n\n#koalafacts #animalmysteries #naturetrivia #dailyquiz #trivia",
+  "media_id": "18099862997261791"
  },
  {
   "lang": "bg",
-  "theme": "teal",
-  "topic": "Известни исторически събития",
-  "question": "Защо на 9 ноември 1989 г. граничните пунктове на Берлинската стена изведнъж се отворили?",
+  "theme": "night",
+  "topic": "Технологии",
+  "question": "От какъв материал е бил корпусът на първия прототип на компютърна мишка?",
   "options": [
-   "Решение на ООН",
-   "Заповед от Москва",
-   "Грешка на говорител",
-   "Военен преврат"
+   "Пластмаса",
+   "Дърво",
+   "Гума",
+   "Метал"
   ],
-  "correct_index": 2,
-  "intro": "Някои от най-големите събития в историята започват съвсем неочаквано. Това е едно от тях, а причината е почти смешна.",
-  "context": "Стената делила Берлин над 28 години. Онази вечер почти никой във властта не очаквал, че ще се отвори. Всичко се случило за броени часове.",
-  "fact": "Говорител сбъркал на пресконференция и казал, че новите правила важат веднага. Хората му повярвали.",
+  "correct_index": 1,
+  "intro": "Държиш я в ръка почти всеки ден и вероятно не мислиш за нея. Но първата в света изглеждала съвсем различно.",
+  "context": "Идеята е от 60-те години на миналия век. Изобретателят искал по-лесен начин да движи курсора по екрана. Устройството имало един бутон и две малки колелца отдолу.",
+  "fact": "Дърво! Първата мишка на Дъглас Енгелбарт от 1964 г. била в дървена кутийка, а кабелът бил като опашка.",
   "box_style": "outline",
   "hashtags": [
-   "#берлинскастена",
-   "#история",
-   "#общакултура"
+   "#технологии",
+   "#компютри",
+   "#викторина"
   ],
-  "caption": "Някои от най-големите събития в историята започват съвсем неочаквано. Това е едно от тях, а причината е почти смешна.\n\nЗащо на 9 ноември 1989 г. граничните пунктове на Берлинската стена изведнъж се отворили?\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#берлинскастена #история #общакултура #общакултура #викторина",
-  "media_id": "18100572005663204"
+  "caption": "Държиш я в ръка почти всеки ден и вероятно не мислиш за нея. Но първата в света изглеждала съвсем различно.\n\nОт какъв материал е бил корпусът на първия прототип на компютърна мишка?\n\nАнкетата е отворена. Без Google!\n\n#технологии #компютри #викторина #знаешличе #общакултура",
+  "media_id": "18032658032929243"
  }
 ]
