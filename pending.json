@@ -1,50 +1,50 @@
 [
  {
   "lang": "en",
-  "theme": "teal",
-  "topic": "Mysteries of the natural world",
-  "question": "Which animal that is not a primate has fingerprints almost identical to a human's?",
+  "theme": "red",
+  "topic": "Famous people",
+  "question": "Which famous scientist won Nobel Prizes in two different sciences, physics and chemistry?",
   "options": [
-   "Wombat",
-   "Koala",
-   "Panda",
-   "Sloth"
+   "Albert Einstein",
+   "Marie Curie",
+   "Alexander Fleming",
+   "Nikola Tesla"
   ],
   "correct_index": 1,
-  "intro": "Here is one for anyone who loves a good crime show. Nature has its own version of the perfect copycat.",
-  "context": "Fingerprints help animals grip things, and a few climbers have them. Most look quite different from ours. But one animal's prints are so similar to ours that experts could mix them up.",
-  "fact": "Koalas! Their prints look so much like ours that even under a microscope they are hard to tell apart.",
+  "intro": "One Nobel Prize is the dream of most scientists. Today's question is about someone who didn't stop at one.",
+  "context": "The Nobel Prizes began in 1901. Winning even one is the peak of a career. Only a handful of people in history have ever won twice, and this person did it in two separate fields.",
+  "fact": "Marie Curie won physics in 1903 and chemistry in 1911. Her notebooks are still radioactive today.",
   "box_style": "outline",
   "hashtags": [
-   "#koalafacts",
-   "#animalmysteries",
-   "#naturetrivia"
+   "#mariecurie",
+   "#nobelprize",
+   "#sciencefacts"
   ],
-  "caption": "Which animal that is not a primate has fingerprints almost identical to a human's?\n\nHere is one for anyone who loves a good crime show. Nature has its own version of the perfect copycat.\n\nPick one. Answer is in tomorrow's Story.\n\n#koalafacts #animalmysteries #naturetrivia #dailyquiz #trivia",
-  "media_id": "18099862997261791"
+  "caption": "Which famous scientist won Nobel Prizes in two different sciences, physics and chemistry?\n\nOne Nobel Prize is the dream of most scientists. Today's question is about someone who didn't stop at one.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#mariecurie #nobelprize #sciencefacts #quiz #trivia",
+  "media_id": "18241944010325581"
  },
  {
   "lang": "bg",
-  "theme": "night",
-  "topic": "Технологии",
-  "question": "От какъв материал е бил корпусът на първия прототип на компютърна мишка?",
+  "theme": "teal",
+  "topic": "Животни и дива природа",
+  "question": "Кое животно оставя изпражненията си във формата на малки кубчета?",
   "options": [
-   "Пластмаса",
-   "Дърво",
-   "Гума",
-   "Метал"
+   "Вомбат",
+   "Кенгуру",
+   "Коала",
+   "Тасманийски дявол"
   ],
-  "correct_index": 1,
-  "intro": "Държиш я в ръка почти всеки ден и вероятно не мислиш за нея. Но първата в света изглеждала съвсем различно.",
-  "context": "Идеята е от 60-те години на миналия век. Изобретателят искал по-лесен начин да движи курсора по екрана. Устройството имало един бутон и две малки колелца отдолу.",
-  "fact": "Дърво! Първата мишка на Дъглас Енгелбарт от 1964 г. била в дървена кутийка, а кабелът бил като опашка.",
+  "correct_index": 0,
+  "intro": "Днес ще говорим за нещо, което в училище рядко влиза в учебната програма. Аз обаче съм учител и ще го кажа спокойно.",
+  "context": "Повечето животни оставят изпражнения, които са кръгли или продълговати. Така изглежда логично, нали? Едно животно обаче е нарушило правилото и учените дълго са се чудили как точно го прави.",
+  "fact": "Вомбатът. Червата му оформят кубчета, а те не се търкалят и така маркират територията му.",
   "box_style": "outline",
   "hashtags": [
-   "#технологии",
-   "#компютри",
-   "#викторина"
+   "#вомбат",
+   "#животни",
+   "#любопитно"
   ],
-  "caption": "Държиш я в ръка почти всеки ден и вероятно не мислиш за нея. Но първата в света изглеждала съвсем различно.\n\nОт какъв материал е бил корпусът на първия прототип на компютърна мишка?\n\nАнкетата е отворена. Без Google!\n\n#технологии #компютри #викторина #знаешличе #общакултура",
-  "media_id": "18032658032929243"
+  "caption": "Кое животно оставя изпражненията си във формата на малки кубчета?\n\nДнес ще говорим за нещо, което в училище рядко влиза в учебната програма. Аз обаче съм учител и ще го кажа спокойно.\n\nАнкетата е отворена. Без Google!\n\n#вомбат #животни #любопитно #любопитно #quiz",
+  "media_id": "18102505154428772"
  }
 ]

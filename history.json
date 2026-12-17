@@ -67,5 +67,15 @@
   "lang": "bg",
   "question": "От какъв материал е бил корпусът на първия прототип на компютърна мишка?",
   "topic": "Технологии"
+ },
+ {
+  "lang": "en",
+  "question": "Which famous scientist won Nobel Prizes in two different sciences, physics and chemistry?",
+  "topic": "Famous people"
+ },
+ {
+  "lang": "bg",
+  "question": "Кое животно оставя изпражненията си във формата на малки кубчета?",
+  "topic": "Животни и дива природа"
  }
 ]
