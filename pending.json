@@ -1,50 +1,50 @@
 [
  {
   "lang": "en",
-  "theme": "red",
-  "topic": "Famous people",
-  "question": "Which famous scientist won Nobel Prizes in two different sciences, physics and chemistry?",
+  "theme": "teal",
+  "topic": "Ancient civilizations",
+  "question": "Besides bread, what was a daily ration for the workers who built Egypt's pyramids?",
   "options": [
-   "Albert Einstein",
-   "Marie Curie",
-   "Alexander Fleming",
-   "Nikola Tesla"
+   "Salt",
+   "Honey",
+   "Beer",
+   "Olive oil"
   ],
-  "correct_index": 1,
-  "intro": "One Nobel Prize is the dream of most scientists. Today's question is about someone who didn't stop at one.",
-  "context": "The Nobel Prizes began in 1901. Winning even one is the peak of a career. Only a handful of people in history have ever won twice, and this person did it in two separate fields.",
-  "fact": "Marie Curie won physics in 1903 and chemistry in 1911. Her notebooks are still radioactive today.",
-  "box_style": "outline",
+  "correct_index": 2,
+  "intro": "Building a pyramid is hungry work, my friends. So what did the crew get for lunch?",
+  "context": "Forget the movie version with whips and slaves. Archaeologists found a town at Giza for the builders, with bakeries and kitchens. The workers were organized into teams and fed from state supplies. Bread was the main item, but not the only one.",
+  "fact": "Beer. It was thick, nutritious and low in alcohol, so workers drank it daily like liquid bread.",
+  "box_style": "filled",
   "hashtags": [
-   "#mariecurie",
-   "#nobelprize",
-   "#sciencefacts"
+   "#ancientegypt",
+   "#pyramids",
+   "#historyfacts"
   ],
-  "caption": "Which famous scientist won Nobel Prizes in two different sciences, physics and chemistry?\n\nOne Nobel Prize is the dream of most scientists. Today's question is about someone who didn't stop at one.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#mariecurie #nobelprize #sciencefacts #quiz #trivia",
-  "media_id": "18241944010325581"
+  "caption": "Building a pyramid is hungry work, my friends. So what did the crew get for lunch?\n\nPoll's open. No googling!\n\n#ancientegypt #pyramids #historyfacts #trivia #generalknowledge",
+  "media_id": "18111815903645469"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Животни и дива природа",
-  "question": "Кое животно оставя изпражненията си във формата на малки кубчета?",
+  "topic": "Известни исторически събития",
+  "question": "Колко години всъщност е продължила Стогодишната война между Англия и Франция?",
   "options": [
-   "Вомбат",
-   "Кенгуру",
-   "Коала",
-   "Тасманийски дявол"
+   "93 години",
+   "116 години",
+   "128 години",
+   "100 години"
   ],
-  "correct_index": 0,
-  "intro": "Днес ще говорим за нещо, което в училище рядко влиза в учебната програма. Аз обаче съм учител и ще го кажа спокойно.",
-  "context": "Повечето животни оставят изпражнения, които са кръгли или продълговати. Така изглежда логично, нали? Едно животно обаче е нарушило правилото и учените дълго са се чудили как точно го прави.",
-  "fact": "Вомбатът. Червата му оформят кубчета, а те не се търкалят и така маркират територията му.",
-  "box_style": "outline",
+  "correct_index": 1,
+  "intro": "Някои имена са толкова сигурни, че никой не ги проверява. Днес ще проверим едно.",
+  "context": "Англия и Франция се бият за френския трон. Конфликтът минава през чумата и през Жана д'Арк. Историците са нарекли войната така чак след като тя е свършила.",
+  "fact": "116 години, от 1337 до 1453 г. На трона са се сменили пет английски крале.",
+  "box_style": "filled",
   "hashtags": [
-   "#вомбат",
-   "#животни",
-   "#любопитно"
+   "#история",
+   "#стогодишнатавойна",
+   "#викторина"
   ],
-  "caption": "Кое животно оставя изпражненията си във формата на малки кубчета?\n\nДнес ще говорим за нещо, което в училище рядко влиза в учебната програма. Аз обаче съм учител и ще го кажа спокойно.\n\nАнкетата е отворена. Без Google!\n\n#вомбат #животни #любопитно #любопитно #quiz",
-  "media_id": "18102505154428772"
+  "caption": "Колко години всъщност е продължила Стогодишната война между Англия и Франция?\n\nНякои имена са толкова сигурни, че никой не ги проверява. Днес ще проверим едно.\n\nИзбери един. Отговорът е в утрешното Story.\n\n#история #стогодишнатавойна #викторина #общакултура #quiz",
+  "media_id": "18112317448964471"
  }
 ]
