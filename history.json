@@ -87,5 +87,15 @@
   "lang": "bg",
   "question": "Колко години всъщност е продължила Стогодишната война между Англия и Франция?",
   "topic": "Известни исторически събития"
+ },
+ {
+  "lang": "en",
+  "question": "Which volcano's eruption led to 1816 being called the Year Without a Summer?",
+  "topic": "Famous historical events"
+ },
+ {
+  "lang": "bg",
+  "question": "Кое лекарство е открито през 1928 г. благодарение на плесен в забравена лабораторна паничка?",
+  "topic": "Изобретения и открития"
  }
 ]

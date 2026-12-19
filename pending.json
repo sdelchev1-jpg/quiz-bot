@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Ancient civilizations",
-  "question": "Besides bread, what was a daily ration for the workers who built Egypt's pyramids?",
+  "topic": "Famous historical events",
+  "question": "Which volcano's eruption led to 1816 being called the Year Without a Summer?",
   "options": [
-   "Salt",
-   "Honey",
-   "Beer",
-   "Olive oil"
+   "Mount Tambora",
+   "Mount Pinatubo",
+   "Mount Vesuvius",
+   "Krakatoa"
   ],
-  "correct_index": 2,
-  "intro": "Building a pyramid is hungry work, my friends. So what did the crew get for lunch?",
-  "context": "Forget the movie version with whips and slaves. Archaeologists found a town at Giza for the builders, with bakeries and kitchens. The workers were organized into teams and fed from state supplies. Bread was the main item, but not the only one.",
-  "fact": "Beer. It was thick, nutritious and low in alcohol, so workers drank it daily like liquid bread.",
+  "correct_index": 0,
+  "intro": "Picture snow in June and crops dying in the middle of summer. Yes, it really happened, and the cause was far away.",
+  "context": "In 1816, farmers in New England saw frost in June and July. Harvests failed across Europe too. The gloomy weather also kept Mary Shelley indoors, where she dreamed up a famous monster story.",
+  "fact": "Mount Tambora, in 1815. Its ash cooled the planet, and the gloomy summer helped inspire Frankenstein.",
   "box_style": "filled",
   "hashtags": [
-   "#ancientegypt",
-   "#pyramids",
-   "#historyfacts"
+   "#yearwithoutasummer",
+   "#volcanohistory",
+   "#historyquiz"
   ],
-  "caption": "Building a pyramid is hungry work, my friends. So what did the crew get for lunch?\n\nPoll's open. No googling!\n\n#ancientegypt #pyramids #historyfacts #trivia #generalknowledge",
-  "media_id": "18111815903645469"
+  "caption": "Picture snow in June and crops dying in the middle of summer. Yes, it really happened, and the cause was far away.\n\nWhich volcano's eruption led to 1816 being called the Year Without a Summer?\n\nWhat's your pick? Poll below 👇\n\n#yearwithoutasummer #volcanohistory #historyquiz #generalknowledge #didyouknow",
+  "media_id": "18150875059584604"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Известни исторически събития",
-  "question": "Колко години всъщност е продължила Стогодишната война между Англия и Франция?",
+  "topic": "Изобретения и открития",
+  "question": "Кое лекарство е открито през 1928 г. благодарение на плесен в забравена лабораторна паничка?",
   "options": [
-   "93 години",
-   "116 години",
-   "128 години",
-   "100 години"
+   "Пеницилин",
+   "Инсулин",
+   "Аспирин",
+   "Парацетамол"
   ],
-  "correct_index": 1,
-  "intro": "Някои имена са толкова сигурни, че никой не ги проверява. Днес ще проверим едно.",
-  "context": "Англия и Франция се бият за френския трон. Конфликтът минава през чумата и през Жана д'Арк. Историците са нарекли войната така чак след като тя е свършила.",
-  "fact": "116 години, от 1337 до 1453 г. На трона са се сменили пет английски крале.",
+  "correct_index": 0,
+  "intro": "Понякога безпорядъкът на бюрото е почти гениален ход. Днешният въпрос е точно за такъв случай.",
+  "context": "Един шотландски учен заминава на почивка и оставя лабораторията си неразтребена. Когато се връща, забелязва нещо странно в една от паничките. Това му наблюдение променя медицината завинаги.",
+  "fact": "Пеницилин. Александър Флеминг видял, че плесента убива бактериите около себе си.",
   "box_style": "filled",
   "hashtags": [
-   "#история",
-   "#стогодишнатавойна",
-   "#викторина"
+   "#пеницилин",
+   "#откритияинауката",
+   "#александърфлеминг"
   ],
-  "caption": "Колко години всъщност е продължила Стогодишната война между Англия и Франция?\n\nНякои имена са толкова сигурни, че никой не ги проверява. Днес ще проверим едно.\n\nИзбери един. Отговорът е в утрешното Story.\n\n#история #стогодишнатавойна #викторина #общакултура #quiz",
-  "media_id": "18112317448964471"
+  "caption": "Понякога безпорядъкът на бюрото е почти гениален ход. Днешният въпрос е точно за такъв случай.\n\nКое лекарство е открито през 1928 г. благодарение на плесен в забравена лабораторна паничка?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#пеницилин #откритияинауката #александърфлеминг #любопитно #quiz",
+  "media_id": "18135072517950668"
  }
 ]
