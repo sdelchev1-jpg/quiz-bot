@@ -107,5 +107,15 @@
   "lang": "bg",
   "question": "Защо маратонът е точно 42,195 км, а не кръгли 40?",
   "topic": "Спорт и световни рекорди"
+ },
+ {
+  "lang": "en",
+  "question": "What helps sea turtles find the beach where they hatched, even decades later?",
+  "topic": "Mysteries of the natural world"
+ },
+ {
+  "lang": "bg",
+  "question": "Колко години всъщност продължава Стогодишната война между Англия и Франция?",
+  "topic": "Известни исторически събития"
  }
 ]

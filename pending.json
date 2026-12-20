@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Unusual laws and traditions",
-  "question": "In which country do people traditionally throw old plates at their friends' doors on New Year's Eve?",
+  "topic": "Mysteries of the natural world",
+  "question": "What helps sea turtles find the beach where they hatched, even decades later?",
   "options": [
-   "Germany",
-   "Portugal",
-   "Denmark",
-   "Greece"
+   "The stars at night",
+   "Sound of the waves",
+   "Ocean temperature",
+   "Earth's magnetic field"
   ],
-  "correct_index": 2,
-  "intro": "Imagine opening your front door on January 1st to a heap of broken crockery. Before you call anyone, hear me out.",
-  "context": "In some places, this is not vandalism. It is a compliment. The old plates are saved up all year and thrown with love. Nobody is expected to be upset, and everyone is supposed to sweep up afterwards.",
-  "fact": "Denmark. The bigger the pile of broken plates at your door, the more friends you have. Lucky you.",
+  "correct_index": 3,
+  "intro": "I once got lost in my own supermarket. Sea turtles clearly do not have this problem.",
+  "context": "A female sea turtle can swim thousands of miles across open ocean. Years later, she returns to almost the exact beach where she hatched. No map, no road signs, no phone signal.",
+  "fact": "Hatchlings memorize their beach's magnetic signature, then use it like a map to return as adults.",
   "box_style": "outline",
   "hashtags": [
-   "#danishtraditions",
-   "#newyearseve",
-   "#quirkycustoms"
+   "#seaturtles",
+   "#animalnavigation",
+   "#naturemysteries"
   ],
-  "caption": "Imagine opening your front door on January 1st to a heap of broken crockery. Before you call anyone, hear me out.\n\nPoll's open. No googling!\n\n#danishtraditions #newyearseve #quirkycustoms #dailyquiz #quiz",
-  "media_id": "18130918579901988"
+  "caption": "I once got lost in my own supermarket. Sea turtles clearly do not have this problem.\n\nWhat helps sea turtles find the beach where they hatched, even decades later?\n\nPoll's open. No googling!\n\n#seaturtles #animalnavigation #naturemysteries #trivia #generalknowledge",
+  "media_id": "18125973181964548"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Спорт и световни рекорди",
-  "question": "Защо маратонът е точно 42,195 км, а не кръгли 40?",
+  "topic": "Известни исторически събития",
+  "question": "Колко години всъщност продължава Стогодишната война между Англия и Франция?",
   "options": [
-   "Грешка при измерване",
-   "Кралско желание",
-   "Пътят Маратон–Атина",
-   "Древноримска мярка"
+   "87 години",
+   "100 години",
+   "132 години",
+   "116 години"
   ],
-  "correct_index": 1,
-  "intro": "42,195 километра. Не 42, не 40, а точно толкова. Който е бягал маратон, сигурно е проклинал тези последни 195 метра.",
-  "context": "Първите маратони не са имали точно определена дължина и са били около 40 км. Числото 42,195 се появява на Олимпийските игри в Лондон през 1908 г. Официално се закрепва чак през 1921 г.",
-  "fact": "Стартът бил при замъка Уиндзор, а финалът пред кралската ложа. Така дистанцията останала завинаги.",
+  "correct_index": 3,
+  "intro": "Днес сме при историята, приятели. Името на тази война си има число в себе си, а на числата не винаги може да се вярва.",
+  "context": "Двете страни спорят кой има право на френския трон. Битките не са непрекъснати, има дълги примирия и още по-дълги паузи за събиране на пари. Във войната се появява и Жана д'Арк.",
+  "fact": "116 години, от 1337 до 1453 г. Името е закръглено, а войната е цели 16 години по-дълга.",
   "box_style": "outline",
   "hashtags": [
-   "#маратон",
-   "#олимпийскиигри",
-   "#спортнитрика"
+   "#история",
+   "#стогодишнатавойна",
+   "#интересничакти"
   ],
-  "caption": "42,195 километра. Не 42, не 40, а точно толкова. Който е бягал маратон, сигурно е проклинал тези последни 195 метра.\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#маратон #олимпийскиигри #спортнитрика #знаешличе #викторина",
-  "media_id": "17947127634403579"
+  "caption": "Колко години всъщност продължава Стогодишната война между Англия и Франция?\n\nДнес сме при историята, приятели. Името на тази война си има число в себе си, а на числата не винаги може да се вярва.\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#история #стогодишнатавойна #интересничакти #любопитно #quiz",
+  "media_id": "18392028160235438"
  }
 ]
