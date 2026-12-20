@@ -219,5 +219,33 @@
   "lang": "bg",
   "question": "Какво е вдъхновило швейцарския инженер Жорж дьо Местрал да измисли велкро лентата?",
   "topic": "Изобретения и открития"
+ },
+ {
+  "lang": "en",
+  "question": "Roughly how much of your body's daily energy does your brain use?",
+  "topic": "Human body",
+  "options": [
+   "About 40%",
+   "About 10%",
+   "About 20%",
+   "About 5%"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "18134326564874836"
+ },
+ {
+  "lang": "en",
+  "question": "Which US president is the only one in history to have received a patent for an invention?",
+  "topic": "Famous people",
+  "options": [
+   "Theodore Roosevelt",
+   "Thomas Jefferson",
+   "George Washington",
+   "Abraham Lincoln"
+  ],
+  "correct_index": 3,
+  "media_id": null,
+  "reel_id": "18086062346767140"
  }
 ]
