@@ -181,5 +181,33 @@
   "correct_index": 0,
   "media_id": "18449505991178796",
   "reel_id": null
+ },
+ {
+  "lang": "en",
+  "question": "Which planet is the hottest in our solar system?",
+  "topic": "Space and planets",
+  "options": [
+   "Venus",
+   "Mars",
+   "Jupiter",
+   "Mercury"
+  ],
+  "correct_index": 0,
+  "media_id": null,
+  "reel_id": "18075119534790590"
+ },
+ {
+  "lang": "bg",
+  "question": "Работата по кое устройство довела до изобретяването на микровълновата печка?",
+  "topic": "Изобретения и открития",
+  "options": [
+   "Хладилник",
+   "Радар",
+   "Телевизор",
+   "Рентгенов апарат"
+  ],
+  "correct_index": 1,
+  "media_id": null,
+  "reel_id": "18486546514113455"
  }
 ]
