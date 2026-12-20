@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Amazing nature",
-  "question": "Which type of tree is the tallest in the world?",
+  "topic": "Oceans and sea life",
+  "question": "Which sea is the only one in the world with no coastline at all?",
   "options": [
-   "Banyan",
-   "Douglas fir",
-   "Baobab",
-   "Coast redwood"
+   "Black Sea",
+   "Coral Sea",
+   "Sargasso Sea",
+   "Arabian Sea"
   ],
-  "correct_index": 3,
-  "intro": "Let's look up today, way up. Trees are quiet, but some of them are seriously showing off.",
-  "context": "Some trees keep growing for over a thousand years. A few get so tall you would need to lean back until your neck complains. Only one type holds the world height record.",
-  "fact": "Coast redwood. One named Hyperion is about 116 metres tall, higher than the Statue of Liberty.",
+  "correct_index": 2,
+  "intro": "Okay, map lovers, this one is a bit of a trick. Think about what actually makes a sea a sea.",
+  "context": "Most seas are tucked against land, like water in a bowl. You can walk up to them, dip a toe in and say hello. One sea is the odd one out. You could sail across it and never see a beach.",
+  "fact": "The Sargasso Sea, in the Atlantic. Its borders are ocean currents, and eels travel here to breed.",
   "box_style": "outline",
   "hashtags": [
-   "#tallesttree",
-   "#naturefacts",
-   "#generalknowledgequiz"
+   "#sargassosea",
+   "#oceanfacts",
+   "#marinelife"
   ],
-  "caption": "Which type of tree is the tallest in the world?\n\nLet's look up today, way up. Trees are quiet, but some of them are seriously showing off.\n\nPoll's open. No googling!\n\n#tallesttree #naturefacts #generalknowledgequiz #didyouknow #generalknowledge",
-  "media_id": "18099873635177901"
+  "caption": "Okay, map lovers, this one is a bit of a trick. Think about what actually makes a sea a sea.\n\nWhat's your pick? Poll below 👇\n\n#sargassosea #oceanfacts #marinelife #didyouknow #trivia",
+  "media_id": "18020303567971261"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Изобретения и открития",
-  "question": "Какво е вдъхновило швейцарския инженер Жорж дьо Местрал да измисли велкро лентата?",
+  "topic": "Езици и произход",
+  "question": "Коя държава има най-много различни говорими езици?",
   "options": [
-   "Лапи на гекон",
-   "Бодли на кактус",
-   "Паяжина",
-   "Плодове на репей"
+   "Индия",
+   "Нигерия",
+   "Папуа Нова Гвинея",
+   "Индонезия"
   ],
-  "correct_index": 3,
-  "intro": "Някои изобретения се раждат в лаборатория. Други след разходка и малко досада.",
-  "context": "Било началото на 40-те години. Дьо Местрал се върнал от разходка из природата, а нещо упорито се лепяло по дрехите му. Вместо да се ядоса, го сложил под микроскоп.",
-  "fact": "Репеи! Под микроскоп видял ситни куки, които се впиват в козина и дрехи. Така се родило велкрото.",
-  "box_style": "filled",
+  "correct_index": 2,
+  "intro": "По света се говорят около 7000 езика. Но въпросът е къде точно са се събрали най-много от тях.",
+  "context": "Езиците не са разпределени равномерно по картата. Някои огромни държави имат само шепа големи езика. А има и места, където съседни общности трудно се разбират помежду си.",
+  "fact": "Папуа Нова Гвинея има над 800 езика за около 10 млн. души. Почти всяка долина си има свой.",
+  "box_style": "outline",
   "hashtags": [
-   "#изобретения",
-   "#любопитно",
-   "#викторина"
+   "#езици",
+   "#общокултура",
+   "#интересничфакти"
   ],
-  "caption": "Някои изобретения се раждат в лаборатория. Други след разходка и малко досада.\n\nКакво е вдъхновило швейцарския инженер Жорж дьо Местрал да измисли велкро лентата?\n\nИзбери един. Отговорът е в утрешното Story.\n\n#изобретения #любопитно #викторина #любопитно #викторина",
-  "media_id": "18176452939465807"
+  "caption": "Коя държава има най-много различни говорими езици?\n\nПо света се говорят около 7000 езика. Но въпросът е къде точно са се събрали най-много от тях.\n\nИзбери един. Отговорът е в утрешното Story.\n\n#езици #общокултура #интересничфакти #общакултура #знаешличе",
+  "media_id": "18161561845521694"
  }
 ]
