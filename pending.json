@@ -2,26 +2,26 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Mysteries of the natural world",
-  "question": "What helps sea turtles find the beach where they hatched, even decades later?",
+  "topic": "World records",
+  "question": "Which country has the most lakes in the world?",
   "options": [
-   "The stars at night",
-   "Sound of the waves",
-   "Ocean temperature",
-   "Earth's magnetic field"
+   "Canada",
+   "Russia",
+   "Finland",
+   "United States"
   ],
-  "correct_index": 3,
-  "intro": "I once got lost in my own supermarket. Sea turtles clearly do not have this problem.",
-  "context": "A female sea turtle can swim thousands of miles across open ocean. Years later, she returns to almost the exact beach where she hatched. No map, no road signs, no phone signal.",
-  "fact": "Hatchlings memorize their beach's magnetic signature, then use it like a map to return as adults.",
+  "correct_index": 0,
+  "intro": "Let's talk about water today. Plenty of it, and in a lot of little pieces.",
+  "context": "One country has so many lakes that nobody has ever counted them all properly. Some are huge, some are tiny ponds with no name. Many were carved out by giant sheets of ice thousands of years ago.",
+  "fact": "Canada. Estimates run into the millions, far ahead of any other country.",
   "box_style": "outline",
   "hashtags": [
-   "#seaturtles",
-   "#animalnavigation",
-   "#naturemysteries"
+   "#worldrecords",
+   "#lakes",
+   "#geographyfacts"
   ],
-  "caption": "I once got lost in my own supermarket. Sea turtles clearly do not have this problem.\n\nWhat helps sea turtles find the beach where they hatched, even decades later?\n\nPoll's open. No googling!\n\n#seaturtles #animalnavigation #naturemysteries #trivia #generalknowledge",
-  "media_id": "18125973181964548"
+  "caption": "Which country has the most lakes in the world?",
+  "media_id": "17995528242104991"
  },
  {
   "lang": "bg",
@@ -29,22 +29,22 @@
   "topic": "Известни исторически събития",
   "question": "Колко години всъщност продължава Стогодишната война между Англия и Франция?",
   "options": [
-   "87 години",
+   "116 години",
    "100 години",
-   "132 години",
-   "116 години"
+   "134 години",
+   "87 години"
   ],
-  "correct_index": 3,
-  "intro": "Днес сме при историята, приятели. Името на тази война си има число в себе си, а на числата не винаги може да се вярва.",
-  "context": "Двете страни спорят кой има право на френския трон. Битките не са непрекъснати, има дълги примирия и още по-дълги паузи за събиране на пари. Във войната се появява и Жана д'Арк.",
-  "fact": "116 години, от 1337 до 1453 г. Името е закръглено, а войната е цели 16 години по-дълга.",
+  "correct_index": 0,
+  "intro": "Днес ни чака малко история и малко математика. Обещавам, че ще е безболезнено.",
+  "context": "Англия и Франция се карат кой има право на френската корона. Битките не вървят всеки ден, има дълги примирия и дори чума по средата. По едно време на сцената излиза и Жана д'Арк.",
+  "fact": "116 години, от 1337 до 1453. Сменили са се пет английски крале.",
   "box_style": "outline",
   "hashtags": [
-   "#история",
    "#стогодишнатавойна",
-   "#интересничакти"
+   "#история",
+   "#общокултура"
   ],
-  "caption": "Колко години всъщност продължава Стогодишната война между Англия и Франция?\n\nДнес сме при историята, приятели. Името на тази война си има число в себе си, а на числата не винаги може да се вярва.\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#история #стогодишнатавойна #интересничакти #любопитно #quiz",
-  "media_id": "18392028160235438"
+  "caption": "Колко години всъщност продължава Стогодишната война между Англия и Франция?",
+  "media_id": "18043798169651387"
  }
 ]
