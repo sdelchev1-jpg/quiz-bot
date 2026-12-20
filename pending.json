@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Famous historical events",
-  "question": "Which volcano's eruption led to 1816 being called the Year Without a Summer?",
+  "topic": "Unusual laws and traditions",
+  "question": "In which country do people traditionally throw old plates at their friends' doors on New Year's Eve?",
   "options": [
-   "Mount Tambora",
-   "Mount Pinatubo",
-   "Mount Vesuvius",
-   "Krakatoa"
+   "Germany",
+   "Portugal",
+   "Denmark",
+   "Greece"
   ],
-  "correct_index": 0,
-  "intro": "Picture snow in June and crops dying in the middle of summer. Yes, it really happened, and the cause was far away.",
-  "context": "In 1816, farmers in New England saw frost in June and July. Harvests failed across Europe too. The gloomy weather also kept Mary Shelley indoors, where she dreamed up a famous monster story.",
-  "fact": "Mount Tambora, in 1815. Its ash cooled the planet, and the gloomy summer helped inspire Frankenstein.",
-  "box_style": "filled",
+  "correct_index": 2,
+  "intro": "Imagine opening your front door on January 1st to a heap of broken crockery. Before you call anyone, hear me out.",
+  "context": "In some places, this is not vandalism. It is a compliment. The old plates are saved up all year and thrown with love. Nobody is expected to be upset, and everyone is supposed to sweep up afterwards.",
+  "fact": "Denmark. The bigger the pile of broken plates at your door, the more friends you have. Lucky you.",
+  "box_style": "outline",
   "hashtags": [
-   "#yearwithoutasummer",
-   "#volcanohistory",
-   "#historyquiz"
+   "#danishtraditions",
+   "#newyearseve",
+   "#quirkycustoms"
   ],
-  "caption": "Picture snow in June and crops dying in the middle of summer. Yes, it really happened, and the cause was far away.\n\nWhich volcano's eruption led to 1816 being called the Year Without a Summer?\n\nWhat's your pick? Poll below 👇\n\n#yearwithoutasummer #volcanohistory #historyquiz #generalknowledge #didyouknow",
-  "media_id": "18150875059584604"
+  "caption": "Imagine opening your front door on January 1st to a heap of broken crockery. Before you call anyone, hear me out.\n\nPoll's open. No googling!\n\n#danishtraditions #newyearseve #quirkycustoms #dailyquiz #quiz",
+  "media_id": "18130918579901988"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Изобретения и открития",
-  "question": "Кое лекарство е открито през 1928 г. благодарение на плесен в забравена лабораторна паничка?",
+  "topic": "Спорт и световни рекорди",
+  "question": "Защо маратонът е точно 42,195 км, а не кръгли 40?",
   "options": [
-   "Пеницилин",
-   "Инсулин",
-   "Аспирин",
-   "Парацетамол"
+   "Грешка при измерване",
+   "Кралско желание",
+   "Пътят Маратон–Атина",
+   "Древноримска мярка"
   ],
-  "correct_index": 0,
-  "intro": "Понякога безпорядъкът на бюрото е почти гениален ход. Днешният въпрос е точно за такъв случай.",
-  "context": "Един шотландски учен заминава на почивка и оставя лабораторията си неразтребена. Когато се връща, забелязва нещо странно в една от паничките. Това му наблюдение променя медицината завинаги.",
-  "fact": "Пеницилин. Александър Флеминг видял, че плесента убива бактериите около себе си.",
-  "box_style": "filled",
+  "correct_index": 1,
+  "intro": "42,195 километра. Не 42, не 40, а точно толкова. Който е бягал маратон, сигурно е проклинал тези последни 195 метра.",
+  "context": "Първите маратони не са имали точно определена дължина и са били около 40 км. Числото 42,195 се появява на Олимпийските игри в Лондон през 1908 г. Официално се закрепва чак през 1921 г.",
+  "fact": "Стартът бил при замъка Уиндзор, а финалът пред кралската ложа. Така дистанцията останала завинаги.",
+  "box_style": "outline",
   "hashtags": [
-   "#пеницилин",
-   "#откритияинауката",
-   "#александърфлеминг"
+   "#маратон",
+   "#олимпийскиигри",
+   "#спортнитрика"
   ],
-  "caption": "Понякога безпорядъкът на бюрото е почти гениален ход. Днешният въпрос е точно за такъв случай.\n\nКое лекарство е открито през 1928 г. благодарение на плесен в забравена лабораторна паничка?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#пеницилин #откритияинауката #александърфлеминг #любопитно #quiz",
-  "media_id": "18135072517950668"
+  "caption": "42,195 километра. Не 42, не 40, а точно толкова. Който е бягал маратон, сигурно е проклинал тези последни 195 метра.\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#маратон #олимпийскиигри #спортнитрика #знаешличе #викторина",
+  "media_id": "17947127634403579"
  }
 ]

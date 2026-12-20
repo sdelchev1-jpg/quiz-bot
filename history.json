@@ -97,5 +97,15 @@
   "lang": "bg",
   "question": "Кое лекарство е открито през 1928 г. благодарение на плесен в забравена лабораторна паничка?",
   "topic": "Изобретения и открития"
+ },
+ {
+  "lang": "en",
+  "question": "In which country do people traditionally throw old plates at their friends' doors on New Year's Eve?",
+  "topic": "Unusual laws and traditions"
+ },
+ {
+  "lang": "bg",
+  "question": "Защо маратонът е точно 42,195 км, а не кръгли 40?",
+  "topic": "Спорт и световни рекорди"
  }
 ]
