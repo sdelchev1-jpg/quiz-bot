@@ -44,7 +44,7 @@ jobs:
 
       - name: Run morning bot (carousel and Story)
         if: github.event.schedule == '0 6 * * *' || inputs.script == 'morning'
-        run: python quiz_bot.py
+        run: python quiz_bot_og.py
 
       - name: Run afternoon bot (reel)
         if: github.event.schedule == '0 13 * * *' || inputs.script == 'afternoon'
