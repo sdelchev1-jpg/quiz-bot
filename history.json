@@ -127,5 +127,31 @@
   "lang": "bg",
   "question": "Колко години всъщност продължава Стогодишната война между Англия и Франция?",
   "topic": "Известни исторически събития"
+ },
+ {
+  "lang": "en",
+  "question": "Why is the sky blue on a sunny day?",
+  "topic": "Everyday science",
+  "options": [
+   "Clouds tint the light",
+   "Dust tints the light",
+   "Oceans reflect upward",
+   "Air scatters blue most"
+  ],
+  "correct_index": 3,
+  "media_id": "18042963173902097"
+ },
+ {
+  "lang": "bg",
+  "question": "Колко сърца има октоподът?",
+  "topic": "Невероятната природа",
+  "options": [
+   "Осем",
+   "Четири",
+   "Две",
+   "Три"
+  ],
+  "correct_index": 3,
+  "media_id": "18257998996311249"
  }
 ]
