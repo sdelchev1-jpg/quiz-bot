@@ -28,6 +28,9 @@ SLIDES = int(os.environ.get("SLIDES", "4"))  # 1 = one image, 2 = question + ans
 NATIVE_POLL = os.environ.get("NATIVE_POLL", "1") == "1"  # attach a votable poll (shown under the post)
 POLL_DURATION_EXTENDED = os.environ.get("POLL_DURATION_EXTENDED", "0") == "1"  # keep poll open indefinitely
 POST_FORMAT = os.environ.get("POST_FORMAT", "reel")  # carousel | reel | both
+POST_FORMAT = os.environ.get("POST_FORMAT", "reel")  # carousel | reel | both
+# Which quizzes to make each run, one per entry. "en,en" = two English, "en,bg" = one English + one Bulgarian.
+QUIZ_LANGS = [x.strip() for x in os.environ.get("QUIZ_LANGS", "en,en").split(",") if x.strip() in ("en", "bg")]
 REEL_QUESTION_S = int(os.environ.get("REEL_QUESTION_S", "4"))  # seconds the question is shown
 REEL_THINK_S = int(os.environ.get("REEL_THINK_S", "5"))  # seconds the answers + countdown are shown
 REEL_ANSWER_S = int(os.environ.get("REEL_ANSWER_S", "7"))  # seconds the answer is shown
@@ -855,18 +858,20 @@ def post_reel(quiz, prefix):
 # ---------- Daily run ----------
 def main():
     history = load_json(HISTORY_FILE)
-    topics = random.sample(TOPICS, 2)
+    topics = random.sample(TOPICS, len(QUIZ_LANGS))
     os.makedirs("out", exist_ok=True)
     done, errors, asked = [], [], []
     want_carousel = POST_FORMAT in ("carousel", "both")
     want_reel = POST_FORMAT in ("reel", "both")
 
-    for lang, topic in zip(LANGS, topics):
+    #for lang, topic in zip(LANGS, topics):
+    for n, (lang, topic) in enumerate(zip(QUIZ_LANGS, topics), start=1):
         try:
             quiz = generate_quiz(lang, topic, history, asked)
             asked.append(quiz["question"])
             print(f"[{lang}] {quiz['question']} | {quiz['options']} | correct: {'ABCD'[quiz['correct_index']]}")
-            prefix = f"out/{lang}"
+            #prefix = f"out/{lang}"
+            prefix = f"out/{n}_{lang}"
             if DRY_RUN:
                 if want_carousel:
                     render_slides(quiz, prefix, poll=NATIVE_POLL)
