@@ -24,7 +24,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Run quiz bot
-        run: python quiz_bot.py
+        run: python instagram_quiz_bot_poll_enabled.py
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
