@@ -24,7 +24,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Run quiz bot
-        run: python quiz_bot_4_slides.py
+        run: python quiz_bot_reel.py
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
