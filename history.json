@@ -153,5 +153,33 @@
   ],
   "correct_index": 3,
   "media_id": "18257998996311249"
+ },
+ {
+  "lang": "en",
+  "question": "Ketchup began as a salty fermented fish sauce, not a tomato one. Which country did it come from?",
+  "topic": "Food and origins",
+  "options": [
+   "England",
+   "Italy",
+   "China",
+   "Mexico"
+  ],
+  "correct_index": 2,
+  "media_id": "18202203031385983",
+  "reel_id": null
+ },
+ {
+  "lang": "bg",
+  "question": "Европейските змиорки плуват хиляди километри, за да се размножат. В кое море отиват?",
+  "topic": "Mysteries of the natural world",
+  "options": [
+   "Саргасово море",
+   "Карибско море",
+   "Норвежко море",
+   "Средиземно море"
+  ],
+  "correct_index": 0,
+  "media_id": "18449505991178796",
+  "reel_id": null
  }
 ]
