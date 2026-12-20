@@ -27,7 +27,7 @@ DRY_RUN = os.environ.get("DRY_RUN") == "1"  # make images only, post nothing
 SLIDES = int(os.environ.get("SLIDES", "4"))  # 1 = one image, 2 = question + answers, 3 = + backstory, 4 = + answer
 NATIVE_POLL = os.environ.get("NATIVE_POLL", "1") == "1"  # attach a votable poll (shown under the post)
 POLL_DURATION_EXTENDED = os.environ.get("POLL_DURATION_EXTENDED", "0") == "1"  # keep poll open indefinitely
-POST_FORMAT = os.environ.get("POST_FORMAT", "carousel")  # carousel | reel | both
+POST_FORMAT = os.environ.get("POST_FORMAT", "reel")  # carousel | reel | both
 REEL_QUESTION_S = int(os.environ.get("REEL_QUESTION_S", "4"))  # seconds the question is shown
 REEL_THINK_S = int(os.environ.get("REEL_THINK_S", "5"))  # seconds the answers + countdown are shown
 REEL_ANSWER_S = int(os.environ.get("REEL_ANSWER_S", "7"))  # seconds the answer is shown
