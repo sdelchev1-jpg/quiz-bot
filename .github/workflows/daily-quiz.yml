@@ -2,15 +2,34 @@ name: Daily quiz
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # 06:00 UTC = 08:00 in Sofia in winter, 09:00 in summer
-  workflow_dispatch:       # manual run button
+    - cron: "0 6 * * *"    # morning: 06:00 UTC = 08:00 in Sofia in winter, 09:00 in summer
+    - cron: "0 13 * * *"   # afternoon: 13:00 UTC = 15:00 in Sofia in winter, 16:00 in summer
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Which bot to run"
+        type: choice
+        options:
+          - morning
+          - afternoon
 
 permissions:
   contents: write
 
+concurrency:
+  group: daily-quiz
+  cancel-in-progress: false
+
 jobs:
   run:
     runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+      CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+      CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
     steps:
       - uses: actions/checkout@v4
 
@@ -23,15 +42,15 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Run quiz bot
-        run: python quiz_bot_reel.py
+      - name: Run morning bot (carousel and Story)
+        if: github.event.schedule == '0 6 * * *' || inputs.script == 'morning'
+        run: python quiz_bot.py
+
+      - name: Run afternoon bot (reel)
+        if: github.event.schedule == '0 13 * * *' || inputs.script == 'afternoon'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
-          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
-          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          POST_FORMAT: reel
+        run: python quiz_bot_reel.py
 
       - name: Save state (history and yesterday's answers)
         if: always()
