@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Oceans and sea life",
-  "question": "Which sea is the only one in the world with no coastline at all?",
+  "topic": "Unusual laws and traditions",
+  "question": "In which country is it illegal to keep just one guinea pig as a pet?",
   "options": [
-   "Black Sea",
-   "Coral Sea",
-   "Sargasso Sea",
-   "Arabian Sea"
+   "Sweden",
+   "The Netherlands",
+   "Switzerland",
+   "Germany"
   ],
   "correct_index": 2,
-  "intro": "Okay, map lovers, this one is a bit of a trick. Think about what actually makes a sea a sea.",
-  "context": "Most seas are tucked against land, like water in a bowl. You can walk up to them, dip a toe in and say hello. One sea is the odd one out. You could sail across it and never see a beach.",
-  "fact": "The Sargasso Sea, in the Atlantic. Its borders are ocean currents, and eels travel here to breed.",
-  "box_style": "outline",
+  "intro": "Some pet laws are stricter than you would expect. This one is about guinea pigs and their feelings.",
+  "context": "Animal welfare rules in some countries go far beyond food and shelter. This law says certain pets are social and get lonely. Rabbits and budgies fall under similar rules, so one is never enough.",
+  "fact": "Switzerland. Guinea pigs are social, so the law requires pairs. Some owners can even rent a companion.",
+  "box_style": "filled",
   "hashtags": [
-   "#sargassosea",
-   "#oceanfacts",
-   "#marinelife"
+   "#unusuallaws",
+   "#guineapigs",
+   "#quizoftheday"
   ],
-  "caption": "Okay, map lovers, this one is a bit of a trick. Think about what actually makes a sea a sea.\n\nWhat's your pick? Poll below 👇\n\n#sargassosea #oceanfacts #marinelife #didyouknow #trivia",
-  "media_id": "18020303567971261"
+  "caption": "In which country is it illegal to keep just one guinea pig as a pet?\n\nSome pet laws are stricter than you would expect. This one is about guinea pigs and their feelings.\n\nPoll's open. No googling!\n\n#unusuallaws #guineapigs #quizoftheday #trivia #dailyquiz",
+  "media_id": "18113356301404051"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Езици и произход",
-  "question": "Коя държава има най-много различни говорими езици?",
+  "topic": "Държави и география",
+  "question": "Знамето на коя държава е единственото в света, което не е четириъгълник?",
   "options": [
-   "Индия",
-   "Нигерия",
-   "Папуа Нова Гвинея",
-   "Индонезия"
+   "Непал",
+   "Бутан",
+   "Шри Ланка",
+   "Швейцария"
   ],
-  "correct_index": 2,
-  "intro": "По света се говорят около 7000 езика. Но въпросът е къде точно са се събрали най-много от тях.",
-  "context": "Езиците не са разпределени равномерно по картата. Някои огромни държави имат само шепа големи езика. А има и места, където съседни общности трудно се разбират помежду си.",
-  "fact": "Папуа Нова Гвинея има над 800 езика за около 10 млн. души. Почти всяка долина си има свой.",
-  "box_style": "outline",
+  "correct_index": 0,
+  "intro": "Знамената обикновено са правоъгълни, а понякога и квадратни. Но има една държава, която не си пада по правилата.",
+  "context": "Повечето знамена се шият лесно и се закачат на всеки флагщок. Една държава обаче е избрала форма, с която шивачите трудно се справят. За сметка на това знамето ѝ се разпознава от пръв поглед.",
+  "fact": "Непал. Знамето му е от два триъгълни вимпела, които наподобяват върховете на Хималаите.",
+  "box_style": "filled",
   "hashtags": [
-   "#езици",
-   "#общокултура",
-   "#интересничфакти"
+   "#знамена",
+   "#географиявикторина",
+   "#непал"
   ],
-  "caption": "Коя държава има най-много различни говорими езици?\n\nПо света се говорят около 7000 езика. Но въпросът е къде точно са се събрали най-много от тях.\n\nИзбери един. Отговорът е в утрешното Story.\n\n#езици #общокултура #интересничфакти #общакултура #знаешличе",
-  "media_id": "18161561845521694"
+  "caption": "Знамената обикновено са правоъгълни, а понякога и квадратни. Но има една държава, която не си пада по правилата.\n\nЗнамето на коя държава е единственото в света, което не е четириъгълник?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#знамена #географиявикторина #непал #общакултура #викторина",
+  "media_id": "17912886675329729"
  }
 ]

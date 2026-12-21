@@ -273,5 +273,31 @@
   ],
   "correct_index": 2,
   "media_id": "18161561845521694"
+ },
+ {
+  "lang": "en",
+  "question": "In which country is it illegal to keep just one guinea pig as a pet?",
+  "topic": "Unusual laws and traditions",
+  "options": [
+   "Sweden",
+   "The Netherlands",
+   "Switzerland",
+   "Germany"
+  ],
+  "correct_index": 2,
+  "media_id": "18113356301404051"
+ },
+ {
+  "lang": "bg",
+  "question": "Знамето на коя държава е единственото в света, което не е четириъгълник?",
+  "topic": "Държави и география",
+  "options": [
+   "Непал",
+   "Бутан",
+   "Шри Ланка",
+   "Швейцария"
+  ],
+  "correct_index": 0,
+  "media_id": "17912886675329729"
  }
 ]
