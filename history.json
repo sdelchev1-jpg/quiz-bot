@@ -299,5 +299,33 @@
   ],
   "correct_index": 0,
   "media_id": "17912886675329729"
+ },
+ {
+  "lang": "en",
+  "question": "The Rosetta Stone finally let scholars read which ancient writing system?",
+  "topic": "Ancient civilizations",
+  "options": [
+   "Sumerian cuneiform",
+   "Mayan glyphs",
+   "Linear B",
+   "Egyptian hieroglyphs"
+  ],
+  "correct_index": 3,
+  "media_id": null,
+  "reel_id": "17998760928080378"
+ },
+ {
+  "lang": "en",
+  "question": "Potatoes are closely tied to Irish cooking, but in which country were they first farmed?",
+  "topic": "Food and origins",
+  "options": [
+   "Spain",
+   "Mexico",
+   "Ireland",
+   "Peru"
+  ],
+  "correct_index": 3,
+  "media_id": null,
+  "reel_id": "18123654149608410"
  }
 ]
