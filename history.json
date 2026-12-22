@@ -327,5 +327,31 @@
   "correct_index": 3,
   "media_id": null,
   "reel_id": "18123654149608410"
+ },
+ {
+  "lang": "en",
+  "question": "In which country do many families traditionally eat KFC fried chicken at Christmas?",
+  "topic": "Unusual laws and traditions",
+  "options": [
+   "Japan",
+   "Brazil",
+   "Canada",
+   "Sweden"
+  ],
+  "correct_index": 0,
+  "media_id": "18137059798765664"
+ },
+ {
+  "lang": "bg",
+  "question": "Защо Марс изглежда червен, когато го гледаме от Земята?",
+  "topic": "Космос и планети",
+  "options": [
+   "Сяра в атмосферата",
+   "Мед в почвата",
+   "Застинала лава",
+   "Ръжда в почвата"
+  ],
+  "correct_index": 3,
+  "media_id": "17983054566171456"
  }
 ]

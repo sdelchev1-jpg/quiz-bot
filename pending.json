@@ -3,48 +3,48 @@
   "lang": "en",
   "theme": "teal",
   "topic": "Unusual laws and traditions",
-  "question": "In which country is it illegal to keep just one guinea pig as a pet?",
+  "question": "In which country do many families traditionally eat KFC fried chicken at Christmas?",
   "options": [
-   "Sweden",
-   "The Netherlands",
-   "Switzerland",
-   "Germany"
+   "Japan",
+   "Brazil",
+   "Canada",
+   "Sweden"
   ],
-  "correct_index": 2,
-  "intro": "Some pet laws are stricter than you would expect. This one is about guinea pigs and their feelings.",
-  "context": "Animal welfare rules in some countries go far beyond food and shelter. This law says certain pets are social and get lonely. Rabbits and budgies fall under similar rules, so one is never enough.",
-  "fact": "Switzerland. Guinea pigs are social, so the law requires pairs. Some owners can even rent a companion.",
-  "box_style": "filled",
+  "correct_index": 0,
+  "intro": "Forget turkey and roast potatoes for a moment. Some countries have a very different idea of a festive dinner.",
+  "context": "This tradition began with a clever ad campaign in the 1970s. Today families order their holiday meal weeks ahead. Without a booking, you may queue for a long time.",
+  "fact": "Japan! A 1974 KFC ad campaign started it, and now many families pre-order their Christmas bucket.",
+  "box_style": "outline",
   "hashtags": [
-   "#unusuallaws",
-   "#guineapigs",
-   "#quizoftheday"
+   "#christmastraditions",
+   "#japanculture",
+   "#funfacts"
   ],
-  "caption": "In which country is it illegal to keep just one guinea pig as a pet?\n\nSome pet laws are stricter than you would expect. This one is about guinea pigs and their feelings.\n\nPoll's open. No googling!\n\n#unusuallaws #guineapigs #quizoftheday #trivia #dailyquiz",
-  "media_id": "18113356301404051"
+  "caption": "Forget turkey and roast potatoes for a moment. Some countries have a very different idea of a festive dinner.\n\nWhat's your pick? Poll below 👇\n\n#christmastraditions #japanculture #funfacts #trivia #dailyquiz",
+  "media_id": "18137059798765664"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Държави и география",
-  "question": "Знамето на коя държава е единственото в света, което не е четириъгълник?",
+  "topic": "Космос и планети",
+  "question": "Защо Марс изглежда червен, когато го гледаме от Земята?",
   "options": [
-   "Непал",
-   "Бутан",
-   "Шри Ланка",
-   "Швейцария"
+   "Сяра в атмосферата",
+   "Мед в почвата",
+   "Застинала лава",
+   "Ръжда в почвата"
   ],
-  "correct_index": 0,
-  "intro": "Знамената обикновено са правоъгълни, а понякога и квадратни. Но има една държава, която не си пада по правилата.",
-  "context": "Повечето знамена се шият лесно и се закачат на всеки флагщок. Една държава обаче е избрала форма, с която шивачите трудно се справят. За сметка на това знамето ѝ се разпознава от пръв поглед.",
-  "fact": "Непал. Знамето му е от два триъгълни вимпела, които наподобяват върховете на Хималаите.",
+  "correct_index": 3,
+  "intro": "Марс се вижда с просто око като ярка червеникава точица на нощното небе. Хората са я забелязвали от хилядолетия.",
+  "context": "Древните римляни кръстили планетата на бога на войната заради цвета є. Днес по повърхността ходят роувъри и взимат проби от нея. Химията зад този цвят ти е по-позната, отколкото си мислиш.",
+  "fact": "Прахът на Марс е пълен с железен оксид, тоест ръжда. Затова планетата изглежда червеникава.",
   "box_style": "filled",
   "hashtags": [
-   "#знамена",
-   "#географиявикторина",
-   "#непал"
+   "#марс",
+   "#космос",
+   "#планети"
   ],
-  "caption": "Знамената обикновено са правоъгълни, а понякога и квадратни. Но има една държава, която не си пада по правилата.\n\nЗнамето на коя държава е единственото в света, което не е четириъгълник?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#знамена #географиявикторина #непал #общакултура #викторина",
-  "media_id": "17912886675329729"
+  "caption": "Защо Марс изглежда червен, когато го гледаме от Земята?\n\nМарс се вижда с просто око като ярка червеникава точица на нощното небе. Хората са я забелязвали от хилядолетия.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#марс #космос #планети #любопитно #знаешличе",
+  "media_id": "17983054566171456"
  }
 ]
