@@ -407,5 +407,33 @@
   ],
   "correct_index": 2,
   "media_id": "17917169352571152"
+ },
+ {
+  "lang": "en",
+  "question": "Which planet spins almost on its side, tilted at about 98 degrees?",
+  "topic": "Space and planets",
+  "options": [
+   "Uranus",
+   "Jupiter",
+   "Saturn",
+   "Neptune"
+  ],
+  "correct_index": 0,
+  "media_id": null,
+  "reel_id": "18114783557337968"
+ },
+ {
+  "lang": "en",
+  "question": "Alexander Fleming came back from holiday in 1928 to a moldy dish. What life-saving medicine did it lead to?",
+  "topic": "Inventions and discoveries",
+  "options": [
+   "Insulin",
+   "Penicillin",
+   "Smallpox vaccine",
+   "Aspirin"
+  ],
+  "correct_index": 1,
+  "media_id": null,
+  "reel_id": "18666458980018335"
  }
 ]
