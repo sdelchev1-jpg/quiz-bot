@@ -381,5 +381,31 @@
   "correct_index": 3,
   "media_id": null,
   "reel_id": "18114524714308328"
+ },
+ {
+  "lang": "en",
+  "question": "Which fish was thought to have died out with the dinosaurs until one turned up in a fishing net in 1938?",
+  "topic": "Mysteries of the natural world",
+  "options": [
+   "Oarfish",
+   "Lungfish",
+   "Coelacanth",
+   "Goblin shark"
+  ],
+  "correct_index": 2,
+  "media_id": "18119180843146795"
+ },
+ {
+  "lang": "bg",
+  "question": "Коя планина е най-висока, ако я мерим от основата ѝ на океанското дъно до върха?",
+  "topic": "Световни рекорди",
+  "options": [
+   "Денали",
+   "Еверест",
+   "Мауна Кеа",
+   "Килиманджаро"
+  ],
+  "correct_index": 2,
+  "media_id": "17917169352571152"
  }
 ]

@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Unusual laws and traditions",
-  "question": "In which country do many families traditionally eat KFC fried chicken at Christmas?",
+  "topic": "Mysteries of the natural world",
+  "question": "Which fish was thought to have died out with the dinosaurs until one turned up in a fishing net in 1938?",
   "options": [
-   "Japan",
-   "Brazil",
-   "Canada",
-   "Sweden"
+   "Oarfish",
+   "Lungfish",
+   "Coelacanth",
+   "Goblin shark"
   ],
-  "correct_index": 0,
-  "intro": "Forget turkey and roast potatoes for a moment. Some countries have a very different idea of a festive dinner.",
-  "context": "This tradition began with a clever ad campaign in the 1970s. Today families order their holiday meal weeks ahead. Without a booking, you may queue for a long time.",
-  "fact": "Japan! A 1974 KFC ad campaign started it, and now many families pre-order their Christmas bucket.",
+  "correct_index": 2,
+  "intro": "Nature loves to prove scientists wrong. Sometimes it does it with a very old fish in a very ordinary net.",
+  "context": "Scientists only knew this fish from fossils, and the fossils stopped millions of years ago. Then a trawler off South Africa hauled up something odd, and a museum curator spotted that it did not belong in the past.",
+  "fact": "The coelacanth. Fossils stopped 66 million years ago, yet it was alive off South Africa all along.",
   "box_style": "outline",
   "hashtags": [
-   "#christmastraditions",
-   "#japanculture",
-   "#funfacts"
+   "#coelacanth",
+   "#livingfossil",
+   "#oceanmysteries"
   ],
-  "caption": "Forget turkey and roast potatoes for a moment. Some countries have a very different idea of a festive dinner.\n\nWhat's your pick? Poll below 👇\n\n#christmastraditions #japanculture #funfacts #trivia #dailyquiz",
-  "media_id": "18137059798765664"
+  "caption": "Nature loves to prove scientists wrong. Sometimes it does it with a very old fish in a very ordinary net.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#coelacanth #livingfossil #oceanmysteries #trivia #generalknowledge",
+  "media_id": "18119180843146795"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Космос и планети",
-  "question": "Защо Марс изглежда червен, когато го гледаме от Земята?",
+  "topic": "Световни рекорди",
+  "question": "Коя планина е най-висока, ако я мерим от основата ѝ на океанското дъно до върха?",
   "options": [
-   "Сяра в атмосферата",
-   "Мед в почвата",
-   "Застинала лава",
-   "Ръжда в почвата"
+   "Денали",
+   "Еверест",
+   "Мауна Кеа",
+   "Килиманджаро"
   ],
-  "correct_index": 3,
-  "intro": "Марс се вижда с просто око като ярка червеникава точица на нощното небе. Хората са я забелязвали от хилядолетия.",
-  "context": "Древните римляни кръстили планетата на бога на войната заради цвета є. Днес по повърхността ходят роувъри и взимат проби от нея. Химията зад този цвят ти е по-позната, отколкото си мислиш.",
-  "fact": "Прахът на Марс е пълен с железен оксид, тоест ръжда. Затова планетата изглежда червеникава.",
-  "box_style": "filled",
+  "correct_index": 2,
+  "intro": "Всички знаем кой е покривът на света. Но резултатът зависи от това откъде започнеш да мериш, също като при ръста на баскетболистите.",
+  "context": "Обикновено височината на планините се мери от морското равнище. Това е удобно, но не е единственият начин. Когато започнем от истинската основа, класацията изглежда съвсем различно.",
+  "fact": "Мауна Кеа в Хавай е над 10 000 м от дъното до върха, а над водата стърчи само 4207 м.",
+  "box_style": "outline",
   "hashtags": [
-   "#марс",
-   "#космос",
-   "#планети"
+   "#световнирекорди",
+   "#планини",
+   "#интересничасти"
   ],
-  "caption": "Защо Марс изглежда червен, когато го гледаме от Земята?\n\nМарс се вижда с просто око като ярка червеникава точица на нощното небе. Хората са я забелязвали от хилядолетия.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#марс #космос #планети #любопитно #знаешличе",
-  "media_id": "17983054566171456"
+  "caption": "Всички знаем кой е покривът на света. Но резултатът зависи от това откъде започнеш да мериш, също като при ръста на баскетболистите.\n\nКоя планина е най-висока, ако я мерим от основата ѝ на океанското дъно до върха?\n\nИзбери един. Отговорът е в утрешното Story.\n\n#световнирекорди #планини #интересничасти #любопитно #quiz",
+  "media_id": "17917169352571152"
  }
 ]
