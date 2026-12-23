@@ -19,6 +19,8 @@ from difflib import SequenceMatcher
 import anthropic
 import requests
 from PIL import Image, ImageDraw, ImageFont
+import sys
+import reel_plus
 
 # ---------- Settings you can edit ----------
 GRAPH = os.environ.get("IG_GRAPH_URL", "https://graph.facebook.com/v21.0")
