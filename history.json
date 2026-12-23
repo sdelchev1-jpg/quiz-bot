@@ -435,5 +435,33 @@
   "correct_index": 1,
   "media_id": null,
   "reel_id": "18666458980018335"
+ },
+ {
+  "lang": "en",
+  "question": "What actually causes the sound of thunder?",
+  "topic": "Everyday science",
+  "options": [
+   "Wind hitting mountains",
+   "Ice cracking in clouds",
+   "Air expanding fast",
+   "Clouds colliding"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "17993164061881754"
+ },
+ {
+  "lang": "en",
+  "question": "Which is the smallest country in the world by land area?",
+  "topic": "Countries and geography",
+  "options": [
+   "Monaco",
+   "Vatican City",
+   "Liechtenstein",
+   "San Marino"
+  ],
+  "correct_index": 1,
+  "media_id": null,
+  "reel_id": "18122059034102556"
  }
 ]
