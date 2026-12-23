@@ -843,7 +843,7 @@ def post_carousel(quiz, prefix):
 
 def post_reel(quiz, prefix):
     """Renders the video, uploads it and publishes it as a reel. Falls back to no poll if the poll is rejected."""
-    video_path = make_video(render_reel_frames(quiz, prefix), f"{prefix}_reel.mp4")
+    video_path = reel_plus.make_reel(sys.modules[__name__], quiz, prefix)
     video_url = upload_video(video_path)
     if NATIVE_POLL:
         try:
@@ -879,7 +879,7 @@ def main():
                     render_slides(quiz, prefix, poll=NATIVE_POLL)
                     print(f"[{lang}] caption:\n{build_caption(quiz, NATIVE_POLL)}\n")
                 if want_reel:
-                    make_video(render_reel_frames(quiz, prefix), f"{prefix}_reel.mp4")
+                    reel_plus.make_reel(sys.modules[__name__], quiz, prefix)
                     print(f"[{lang}] reel caption:\n{build_caption(quiz, NATIVE_POLL, reel=True)}\n")
                 done.append(quiz)
                 continue
