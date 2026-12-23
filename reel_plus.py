@@ -1,7 +1,7 @@
 """Narrated, image-rich reels for the daily quiz bot. Put this file next to your bot script.
 
 Needs:  pip install edge-tts      (free voices, no key; an unofficial Microsoft service)
-        PEXELS_API_KEY            (free key from pexels.com/api; without it you get plain backgrounds)
+        PIXABAY_API_KEY           (free key from pixabay.com/api/docs; without it you get plain backgrounds)
         ffmpeg + ffprobe
 Usage:  reel_plus.make_reel(bot_module, quiz, prefix)  ->  path to the MP4
 """
@@ -61,22 +61,26 @@ Return ONLY JSON: {{"question": "scene that does NOT give away the answer",
 
 
 def fetch_photo(query, used):
-    """Returns a PIL image from Pexels, or None."""
-    key = os.environ.get("PEXELS_API_KEY")
+    """Returns a PIL image from Pixabay, or None."""
+    key = os.environ.get("PIXABAY_API_KEY")
     if not key:
+        print("PIXABAY_API_KEY is not set, using a plain background")
         return None
     try:
-        r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
-                         params={"query": query, "per_page": 8, "orientation": "portrait"}, timeout=30)
-        r.raise_for_status()
-        for p in r.json().get("photos", []):
+        r = requests.get("https://pixabay.com/api/", timeout=30,
+                         params={"key": key, "q": query[:100], "image_type": "photo",
+                                 "orientation": "vertical", "safesearch": "true", "per_page": 8})
+        if not r.ok:  # don't print the URL, it contains the key
+            print(f"Pixabay error {r.status_code} for '{query}'")
+            return None
+        for p in r.json().get("hits", []):
             if p["id"] not in used:
                 used.add(p["id"])
-                img = requests.get(p["src"]["large2x"], timeout=60)
+                img = requests.get(p["largeImageURL"], timeout=60)
                 img.raise_for_status()
                 return Image.open(io.BytesIO(img.content)).convert("RGB")
     except Exception as e:
-        print(f"No photo for '{query}': {e}")
+        print(f"No photo for '{query}': {type(e).__name__}")
     return None
 
 
