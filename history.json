@@ -489,5 +489,33 @@
   ],
   "correct_index": 0,
   "media_id": "18176259622422087"
+ },
+ {
+  "lang": "en",
+  "question": "Which ancient civilization's base-60 counting gave us 60 minutes in an hour?",
+  "topic": "Ancient civilizations",
+  "options": [
+   "Mesopotamia",
+   "Ancient China",
+   "Ancient Greece",
+   "Ancient Egypt"
+  ],
+  "correct_index": 0,
+  "media_id": null,
+  "reel_id": "18158322019526774"
+ },
+ {
+  "lang": "en",
+  "question": "Which animal with a backbone has the longest known lifespan of any vertebrate?",
+  "topic": "World records",
+  "options": [
+   "Orca",
+   "Galápagos tortoise",
+   "Greenland shark",
+   "Bowhead whale"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "18095641625708795"
  }
 ]
