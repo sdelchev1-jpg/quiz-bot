@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Mysteries of the natural world",
-  "question": "Which fish was thought to have died out with the dinosaurs until one turned up in a fishing net in 1938?",
+  "topic": "Plants and nature",
+  "question": "Which of these fruits is a true berry according to botanists?",
   "options": [
-   "Oarfish",
-   "Lungfish",
-   "Coelacanth",
-   "Goblin shark"
+   "Banana",
+   "Raspberry",
+   "Blackberry",
+   "Strawberry"
   ],
-  "correct_index": 2,
-  "intro": "Nature loves to prove scientists wrong. Sometimes it does it with a very old fish in a very ordinary net.",
-  "context": "Scientists only knew this fish from fossils, and the fossils stopped millions of years ago. Then a trawler off South Africa hauled up something odd, and a museum curator spotted that it did not belong in the past.",
-  "fact": "The coelacanth. Fossils stopped 66 million years ago, yet it was alive off South Africa all along.",
+  "correct_index": 0,
+  "intro": "Your fruit bowl has been keeping secrets from you. Today we find out which of its residents is not what it seems.",
+  "context": "Botanists don't care what we call a fruit in the kitchen. They look at how it grows from the flower and what is inside it. Using that rulebook, the word berry means something quite different from what the supermarket says.",
+  "fact": "Banana! Strawberries, raspberries and blackberries are not true berries, but bananas are.",
   "box_style": "outline",
   "hashtags": [
-   "#coelacanth",
-   "#livingfossil",
-   "#oceanmysteries"
+   "#botany",
+   "#fruitfacts",
+   "#plantfacts"
   ],
-  "caption": "Nature loves to prove scientists wrong. Sometimes it does it with a very old fish in a very ordinary net.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#coelacanth #livingfossil #oceanmysteries #trivia #generalknowledge",
-  "media_id": "18119180843146795"
+  "caption": "Your fruit bowl has been keeping secrets from you. Today we find out which of its residents is not what it seems.\n\nPick one. Answer is in tomorrow's Story.\n\n#botany #fruitfacts #plantfacts #trivia #quiz",
+  "media_id": "18012574047007836"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Световни рекорди",
-  "question": "Коя планина е най-висока, ако я мерим от основата ѝ на океанското дъно до върха?",
+  "topic": "Everyday science",
+  "question": "Кой газ има най-много във въздуха, който дишаме?",
   "options": [
-   "Денали",
-   "Еверест",
-   "Мауна Кеа",
-   "Килиманджаро"
+   "Азот",
+   "Кислород",
+   "Въглероден диоксид",
+   "Водород"
   ],
-  "correct_index": 2,
-  "intro": "Всички знаем кой е покривът на света. Но резултатът зависи от това откъде започнеш да мериш, също като при ръста на баскетболистите.",
-  "context": "Обикновено височината на планините се мери от морското равнище. Това е удобно, но не е единственият начин. Когато започнем от истинската основа, класацията изглежда съвсем различно.",
-  "fact": "Мауна Кеа в Хавай е над 10 000 м от дъното до върха, а над водата стърчи само 4207 м.",
-  "box_style": "outline",
+  "correct_index": 0,
+  "intro": "Дишаш го в момента и вероятно никога не си се питал от какво е направен. Време е да се запознаем по-отблизо.",
+  "context": "Възрастен човек поема въздух около 20 000 пъти на ден. Въздухът е смес от няколко газа, а един от тях е с огромна преднина пред всички останали.",
+  "fact": "Азотът е около 78% от въздуха. Кислородът, който ни трябва, е само около 21%.",
+  "box_style": "filled",
   "hashtags": [
-   "#световнирекорди",
-   "#планини",
+   "#въздух",
+   "#ежедневнанаука",
    "#интересничасти"
   ],
-  "caption": "Всички знаем кой е покривът на света. Но резултатът зависи от това откъде започнеш да мериш, също като при ръста на баскетболистите.\n\nКоя планина е най-висока, ако я мерим от основата ѝ на океанското дъно до върха?\n\nИзбери един. Отговорът е в утрешното Story.\n\n#световнирекорди #планини #интересничасти #любопитно #quiz",
-  "media_id": "17917169352571152"
+  "caption": "Кой газ има най-много във въздуха, който дишаме?\n\nДишаш го в момента и вероятно никога не си се питал от какво е направен. Време е да се запознаем по-отблизо.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#въздух #ежедневнанаука #интересничасти #викторина #знаешличе",
+  "media_id": "18176259622422087"
  }
 ]

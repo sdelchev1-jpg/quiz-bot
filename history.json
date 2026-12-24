@@ -463,5 +463,31 @@
   "correct_index": 1,
   "media_id": null,
   "reel_id": "18122059034102556"
+ },
+ {
+  "lang": "en",
+  "question": "Which of these fruits is a true berry according to botanists?",
+  "topic": "Plants and nature",
+  "options": [
+   "Banana",
+   "Raspberry",
+   "Blackberry",
+   "Strawberry"
+  ],
+  "correct_index": 0,
+  "media_id": "18012574047007836"
+ },
+ {
+  "lang": "bg",
+  "question": "Кой газ има най-много във въздуха, който дишаме?",
+  "topic": "Everyday science",
+  "options": [
+   "Азот",
+   "Кислород",
+   "Въглероден диоксид",
+   "Водород"
+  ],
+  "correct_index": 0,
+  "media_id": "18176259622422087"
  }
 ]
