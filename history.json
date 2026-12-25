@@ -543,5 +543,33 @@
   ],
   "correct_index": 3,
   "media_id": "18150195214659934"
+ },
+ {
+  "lang": "en",
+  "question": "Roman emperor Vespasian taxed people who collected what from the city's public toilets?",
+  "topic": "Ancient civilizations",
+  "options": [
+   "Animal fat",
+   "Wood ash",
+   "Human urine",
+   "Sea salt"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "17887291020535147"
+ },
+ {
+  "lang": "en",
+  "question": "The Caesar salad is named after a chef called Caesar Cardini. In which country did he first make it?",
+  "topic": "Food and origins",
+  "options": [
+   "Italy",
+   "United States",
+   "Mexico",
+   "France"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "17874064551661627"
  }
 ]
