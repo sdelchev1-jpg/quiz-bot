@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Plants and nature",
-  "question": "Which of these fruits is a true berry according to botanists?",
+  "topic": "Oceans and sea life",
+  "question": "An octopus has blue blood. Which metal is responsible for that color?",
   "options": [
-   "Banana",
-   "Raspberry",
-   "Blackberry",
-   "Strawberry"
+   "Zinc",
+   "Silver",
+   "Copper",
+   "Iron"
   ],
-  "correct_index": 0,
-  "intro": "Your fruit bowl has been keeping secrets from you. Today we find out which of its residents is not what it seems.",
-  "context": "Botanists don't care what we call a fruit in the kitchen. They look at how it grows from the flower and what is inside it. Using that rulebook, the word berry means something quite different from what the supermarket says.",
-  "fact": "Banana! Strawberries, raspberries and blackberries are not true berries, but bananas are.",
+  "correct_index": 2,
+  "intro": "Octopuses are strange in the best way. Today we are looking inside one.",
+  "context": "An octopus has three hearts and a very different way of moving oxygen around its body. That works well in cold, deep water where oxygen is scarce. Our own blood does the job with a different ingredient, and the result is a different color.",
+  "fact": "Copper. Their blood uses hemocyanin, which turns blue when it carries oxygen.",
   "box_style": "outline",
   "hashtags": [
-   "#botany",
-   "#fruitfacts",
-   "#plantfacts"
+   "#octopus",
+   "#marinebiology",
+   "#oceanfacts"
   ],
-  "caption": "Your fruit bowl has been keeping secrets from you. Today we find out which of its residents is not what it seems.\n\nPick one. Answer is in tomorrow's Story.\n\n#botany #fruitfacts #plantfacts #trivia #quiz",
-  "media_id": "18012574047007836"
+  "caption": "Octopuses are strange in the best way. Today we are looking inside one.\n\nAn octopus has blue blood. Which metal is responsible for that color?\n\nWhat's your pick? Poll below 👇\n\n#octopus #marinebiology #oceanfacts #trivia #didyouknow",
+  "media_id": "18513522781097578"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Everyday science",
-  "question": "Кой газ има най-много във въздуха, който дишаме?",
+  "topic": "Спорт и световни рекорди",
+  "question": "През 1987 г. Стефка Костадинова скача 2,09 м и рекордът ѝ още не е подобрен. В кой град го поставя?",
   "options": [
-   "Азот",
-   "Кислород",
-   "Въглероден диоксид",
-   "Водород"
+   "Токио",
+   "Стокхолм",
+   "София",
+   "Рим"
   ],
-  "correct_index": 0,
-  "intro": "Дишаш го в момента и вероятно никога не си се питал от какво е направен. Време е да се запознаем по-отблизо.",
-  "context": "Възрастен човек поема въздух около 20 000 пъти на ден. Въздухът е смес от няколко газа, а един от тях е с огромна преднина пред всички останали.",
-  "fact": "Азотът е около 78% от въздуха. Кислородът, който ни трябва, е само около 21%.",
+  "correct_index": 3,
+  "intro": "Един български рекорд стои непобит от времето, когато повечето от нас още не са били родени. Или пък са били съвсем малки.",
+  "context": "2,09 м е малко над височината на стандартна врата. Никоя жена в света не е прескачала по-високо вече десетилетия. Това е един от най-дълготрайните рекорди в леката атлетика.",
+  "fact": "Рим, на световното първенство през 1987 г. Рекордът от 2,09 м стои вече над 35 години.",
   "box_style": "filled",
   "hashtags": [
-   "#въздух",
-   "#ежедневнанаука",
-   "#интересничасти"
+   "#стефкакостадинова",
+   "#светровирекорди",
+   "#леткаатлетика"
   ],
-  "caption": "Кой газ има най-много във въздуха, който дишаме?\n\nДишаш го в момента и вероятно никога не си се питал от какво е направен. Време е да се запознаем по-отблизо.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#въздух #ежедневнанаука #интересничасти #викторина #знаешличе",
-  "media_id": "18176259622422087"
+  "caption": "Един български рекорд стои непобит от времето, когато повечето от нас още не са били родени. Или пък са били съвсем малки.\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#стефкакостадинова #светровирекорди #леткаатлетика #викторина #quiz",
+  "media_id": "18150195214659934"
  }
 ]

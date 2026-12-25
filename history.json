@@ -517,5 +517,31 @@
   "correct_index": 2,
   "media_id": null,
   "reel_id": "18095641625708795"
+ },
+ {
+  "lang": "en",
+  "question": "An octopus has blue blood. Which metal is responsible for that color?",
+  "topic": "Oceans and sea life",
+  "options": [
+   "Zinc",
+   "Silver",
+   "Copper",
+   "Iron"
+  ],
+  "correct_index": 2,
+  "media_id": "18513522781097578"
+ },
+ {
+  "lang": "bg",
+  "question": "През 1987 г. Стефка Костадинова скача 2,09 м и рекордът ѝ още не е подобрен. В кой град го поставя?",
+  "topic": "Спорт и световни рекорди",
+  "options": [
+   "Токио",
+   "Стокхолм",
+   "София",
+   "Рим"
+  ],
+  "correct_index": 3,
+  "media_id": "18150195214659934"
  }
 ]
