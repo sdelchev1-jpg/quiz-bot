@@ -597,5 +597,33 @@
   ],
   "correct_index": 3,
   "media_id": "18009791409040580"
+ },
+ {
+  "lang": "en",
+  "question": "Which animal is the fastest on Earth, hitting over 300 km/h when it dives?",
+  "topic": "Amazing nature",
+  "options": [
+   "Ostrich",
+   "Peregrine falcon",
+   "Sailfish",
+   "Cheetah"
+  ],
+  "correct_index": 1,
+  "media_id": null,
+  "reel_id": "18002735367029192"
+ },
+ {
+  "lang": "en",
+  "question": "Which country has the only national flag in the world that is not four-sided?",
+  "topic": "Countries and geography",
+  "options": [
+   "Bhutan",
+   "Mongolia",
+   "Sri Lanka",
+   "Nepal"
+  ],
+  "correct_index": 3,
+  "media_id": null,
+  "reel_id": "18351183292260915"
  }
 ]
