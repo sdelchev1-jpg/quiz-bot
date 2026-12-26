@@ -571,5 +571,31 @@
   "correct_index": 2,
   "media_id": null,
   "reel_id": "17874064551661627"
+ },
+ {
+  "lang": "en",
+  "question": "Which ancient civilization built the mountain city of Machu Picchu?",
+  "topic": "Ancient civilizations",
+  "options": [
+   "Inca",
+   "Aztec",
+   "Maya",
+   "Olmec"
+  ],
+  "correct_index": 0,
+  "media_id": "18135605290830970"
+ },
+ {
+  "lang": "bg",
+  "question": "Кое растение може да порасне почти с метър само за едно денонощие?",
+  "topic": "Растения и природа",
+  "options": [
+   "Царевица",
+   "Слънчоглед",
+   "Евкалипт",
+   "Бамбук"
+  ],
+  "correct_index": 3,
+  "media_id": "18009791409040580"
  }
 ]

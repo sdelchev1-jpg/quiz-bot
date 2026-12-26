@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Oceans and sea life",
-  "question": "An octopus has blue blood. Which metal is responsible for that color?",
+  "topic": "Ancient civilizations",
+  "question": "Which ancient civilization built the mountain city of Machu Picchu?",
   "options": [
-   "Zinc",
-   "Silver",
-   "Copper",
-   "Iron"
+   "Inca",
+   "Aztec",
+   "Maya",
+   "Olmec"
   ],
-  "correct_index": 2,
-  "intro": "Octopuses are strange in the best way. Today we are looking inside one.",
-  "context": "An octopus has three hearts and a very different way of moving oxygen around its body. That works well in cold, deep water where oxygen is scarce. Our own blood does the job with a different ingredient, and the result is a different color.",
-  "fact": "Copper. Their blood uses hemocyanin, which turns blue when it carries oxygen.",
-  "box_style": "outline",
+  "correct_index": 0,
+  "intro": "Today we're heading up to a city in the clouds. Pack a jacket, it gets chilly up there.",
+  "context": "Machu Picchu sits on a ridge about 2,400 meters above sea level. It was built around 1450 and left empty about a century later. Today it is one of the most visited ancient sites in the world.",
+  "fact": "The Inca. Their stones fit so tightly that no mortar was needed, and the walls survive earthquakes.",
+  "box_style": "filled",
   "hashtags": [
-   "#octopus",
-   "#marinebiology",
-   "#oceanfacts"
+   "#machupicchu",
+   "#inca",
+   "#ancienthistory"
   ],
-  "caption": "Octopuses are strange in the best way. Today we are looking inside one.\n\nAn octopus has blue blood. Which metal is responsible for that color?\n\nWhat's your pick? Poll below 👇\n\n#octopus #marinebiology #oceanfacts #trivia #didyouknow",
-  "media_id": "18513522781097578"
+  "caption": "Which ancient civilization built the mountain city of Machu Picchu?\n\nToday we're heading up to a city in the clouds. Pack a jacket, it gets chilly up there.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#machupicchu #inca #ancienthistory #quiz #dailyquiz",
+  "media_id": "18135605290830970"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Спорт и световни рекорди",
-  "question": "През 1987 г. Стефка Костадинова скача 2,09 м и рекордът ѝ още не е подобрен. В кой град го поставя?",
+  "topic": "Растения и природа",
+  "question": "Кое растение може да порасне почти с метър само за едно денонощие?",
   "options": [
-   "Токио",
-   "Стокхолм",
-   "София",
-   "Рим"
+   "Царевица",
+   "Слънчоглед",
+   "Евкалипт",
+   "Бамбук"
   ],
   "correct_index": 3,
-  "intro": "Един български рекорд стои непобит от времето, когато повечето от нас още не са били родени. Или пък са били съвсем малки.",
-  "context": "2,09 м е малко над височината на стандартна врата. Никоя жена в света не е прескачала по-високо вече десетилетия. Това е един от най-дълготрайните рекорди в леката атлетика.",
-  "fact": "Рим, на световното първенство през 1987 г. Рекордът от 2,09 м стои вече над 35 години.",
+  "intro": "Повечето растения растат толкова бавно, че гледането им е като гледане на боя как съхне. Едно от тях обаче не си губи времето.",
+  "context": "Повечето растения никога не ги хващаме в крачка. Този рекордьор е изключение. Някои негови видове израстват с по няколко сантиметра на час, дори докато спите.",
+  "fact": "Бамбукът! Някои видове растат до 90 см на ден, достатъчно бързо, за да им видиш растежа с просто око.",
   "box_style": "filled",
   "hashtags": [
-   "#стефкакостадинова",
-   "#светровирекорди",
-   "#леткаатлетика"
+   "#бамбук",
+   "#растения",
+   "#природатаоколонас"
   ],
-  "caption": "Един български рекорд стои непобит от времето, когато повечето от нас още не са били родени. Или пък са били съвсем малки.\n\nГласувай в анкетата, утре ще кажа кой е верният.\n\n#стефкакостадинова #светровирекорди #леткаатлетика #викторина #quiz",
-  "media_id": "18150195214659934"
+  "caption": "Кое растение може да порасне почти с метър само за едно денонощие?\n\nПовечето растения растат толкова бавно, че гледането им е като гледане на боя как съхне. Едно от тях обаче не си губи времето.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#бамбук #растения #природатаоколонас #любопитно #quiz",
+  "media_id": "18009791409040580"
  }
 ]
