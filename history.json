@@ -625,5 +625,31 @@
   "correct_index": 3,
   "media_id": null,
   "reel_id": "18351183292260915"
+ },
+ {
+  "lang": "en",
+  "question": "Which is the longest bone in the adult human body?",
+  "topic": "Human body",
+  "options": [
+   "Shin bone",
+   "Thigh bone",
+   "Collarbone",
+   "Upper arm bone"
+  ],
+  "correct_index": 1,
+  "media_id": "18102715568444202"
+ },
+ {
+  "lang": "bg",
+  "question": "Кое животно, което не е примат, има отпечатъци от пръсти, почти като човешките?",
+  "topic": "Животни и дива природа",
+  "options": [
+   "Видра",
+   "Ленивец",
+   "Панда",
+   "Коала"
+  ],
+  "correct_index": 3,
+  "media_id": "18023313734972228"
  }
 ]

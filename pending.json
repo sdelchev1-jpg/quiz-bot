@@ -1,50 +1,50 @@
 [
  {
   "lang": "en",
-  "theme": "teal",
-  "topic": "Ancient civilizations",
-  "question": "Which ancient civilization built the mountain city of Machu Picchu?",
+  "theme": "green",
+  "topic": "Human body",
+  "question": "Which is the longest bone in the adult human body?",
   "options": [
-   "Inca",
-   "Aztec",
-   "Maya",
-   "Olmec"
+   "Shin bone",
+   "Thigh bone",
+   "Collarbone",
+   "Upper arm bone"
   ],
-  "correct_index": 0,
-  "intro": "Today we're heading up to a city in the clouds. Pack a jacket, it gets chilly up there.",
-  "context": "Machu Picchu sits on a ridge about 2,400 meters above sea level. It was built around 1450 and left empty about a century later. Today it is one of the most visited ancient sites in the world.",
-  "fact": "The Inca. Their stones fit so tightly that no mortar was needed, and the walls survive earthquakes.",
-  "box_style": "filled",
+  "correct_index": 1,
+  "intro": "Your skeleton is working hard right now, and you probably haven't thanked it today. Let's talk about its biggest piece.",
+  "context": "An adult has 206 bones. The smallest ones sit inside your ear and are about the size of a grain of rice. The longest one is a real workhorse.",
+  "fact": "The thigh bone, or femur, is about a quarter of your height and tougher than concrete by weight.",
+  "box_style": "outline",
   "hashtags": [
-   "#machupicchu",
-   "#inca",
-   "#ancienthistory"
+   "#humanbody",
+   "#skeleton",
+   "#bodyfacts"
   ],
-  "caption": "Which ancient civilization built the mountain city of Machu Picchu?\n\nToday we're heading up to a city in the clouds. Pack a jacket, it gets chilly up there.\n\nVote in the poll and tell me tomorrow if you got it.\n\n#machupicchu #inca #ancienthistory #quiz #dailyquiz",
-  "media_id": "18135605290830970"
+  "caption": "Your skeleton is working hard right now, and you probably haven't thanked it today. Let's talk about its biggest piece.\n\nWhich is the longest bone in the adult human body?\n\nPick one. Answer is in tomorrow's Story.\n\n#humanbody #skeleton #bodyfacts #quiz #didyouknow",
+  "media_id": "18102715568444202"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Растения и природа",
-  "question": "Кое растение може да порасне почти с метър само за едно денонощие?",
+  "topic": "Животни и дива природа",
+  "question": "Кое животно, което не е примат, има отпечатъци от пръсти, почти като човешките?",
   "options": [
-   "Царевица",
-   "Слънчоглед",
-   "Евкалипт",
-   "Бамбук"
+   "Видра",
+   "Ленивец",
+   "Панда",
+   "Коала"
   ],
   "correct_index": 3,
-  "intro": "Повечето растения растат толкова бавно, че гледането им е като гледане на боя как съхне. Едно от тях обаче не си губи времето.",
-  "context": "Повечето растения никога не ги хващаме в крачка. Този рекордьор е изключение. Някои негови видове израстват с по няколко сантиметра на час, дори докато спите.",
-  "fact": "Бамбукът! Някои видове растат до 90 см на ден, достатъчно бързо, за да им видиш растежа с просто око.",
-  "box_style": "filled",
+  "intro": "Отпечатъците от пръсти са нещо, което си мислим, че е само наше. Е, не съвсем.",
+  "context": "Шарките по пръстите ни помагат да хващаме здраво. Приматите ги имат, но има и животно от съвсем друга група, което ги е развило напълно самостоятелно. Дори под микроскоп разликата е трудна за забелязване.",
+  "fact": "Коалата! Отпечатъците ѝ са толкова като човешките, че теоретично могат да объркат криминалисти.",
+  "box_style": "outline",
   "hashtags": [
-   "#бамбук",
-   "#растения",
-   "#природатаоколонас"
+   "#коала",
+   "#животните",
+   "#интересничасти"
   ],
-  "caption": "Кое растение може да порасне почти с метър само за едно денонощие?\n\nПовечето растения растат толкова бавно, че гледането им е като гледане на боя как съхне. Едно от тях обаче не си губи времето.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#бамбук #растения #природатаоколонас #любопитно #quiz",
-  "media_id": "18009791409040580"
+  "caption": "Отпечатъците от пръсти са нещо, което си мислим, че е само наше. Е, не съвсем.\n\nИзбери един. Отговорът е в утрешното Story.\n\n#коала #животните #интересничасти #любопитно #знаешличе",
+  "media_id": "18023313734972228"
  }
 ]
