@@ -679,5 +679,31 @@
   "correct_index": 1,
   "media_id": null,
   "reel_id": "18097461686234776"
+ },
+ {
+  "lang": "en",
+  "question": "Curries and Thai dishes are famous for their heat, but chili peppers first grew in which part of the world?",
+  "topic": "Food and origins",
+  "options": [
+   "West Africa",
+   "South Asia",
+   "The Americas",
+   "Southeast Asia"
+  ],
+  "correct_index": 2,
+  "media_id": "18364834429218085"
+ },
+ {
+  "lang": "bg",
+  "question": "От кой метал е направен основно златният медал на Олимпиадата?",
+  "topic": "Спорт и световни рекорди",
+  "options": [
+   "Злато",
+   "Сребро",
+   "Бронз",
+   "Мед"
+  ],
+  "correct_index": 1,
+  "media_id": "18105412616089216"
  }
 ]
