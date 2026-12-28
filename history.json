@@ -705,5 +705,33 @@
   ],
   "correct_index": 1,
   "media_id": "18105412616089216"
+ },
+ {
+  "lang": "en",
+  "question": "Why does Mars look red?",
+  "topic": "Space and planets",
+  "options": [
+   "Copper in its rocks",
+   "Rusty iron in its dust",
+   "Constant lava flows",
+   "Sulfur in its clouds"
+  ],
+  "correct_index": 1,
+  "media_id": null,
+  "reel_id": "18123306128277818"
+ },
+ {
+  "lang": "en",
+  "question": "Apples float in water. About a quarter of an apple is made up of what?",
+  "topic": "Plants and nature",
+  "options": [
+   "Fiber",
+   "Sugar",
+   "Air",
+   "Starch"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "18226702537346882"
  }
 ]
