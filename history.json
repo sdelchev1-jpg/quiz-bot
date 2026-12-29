@@ -759,5 +759,33 @@
   ],
   "correct_index": 3,
   "media_id": "18114898903908678"
+ },
+ {
+  "lang": "en",
+  "question": "Polar bear fur looks white, but each individual hair is actually what?",
+  "topic": "Amazing nature",
+  "options": [
+   "Transparent",
+   "Silvery blue",
+   "Light grey",
+   "Pale yellow"
+  ],
+  "correct_index": 0,
+  "media_id": null,
+  "reel_id": "18009799077044537"
+ },
+ {
+  "lang": "en",
+  "question": "How long does sunlight take to travel from the Sun to the Earth?",
+  "topic": "Space and planets",
+  "options": [
+   "About 8 seconds",
+   "About 80 minutes",
+   "About 8 hours",
+   "About 8 minutes"
+  ],
+  "correct_index": 3,
+  "media_id": null,
+  "reel_id": "18026220770975812"
  }
 ]
