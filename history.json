@@ -733,5 +733,31 @@
   "correct_index": 2,
   "media_id": null,
   "reel_id": "18226702537346882"
+ },
+ {
+  "lang": "en",
+  "question": "Which famous composer kept writing music after going almost completely deaf?",
+  "topic": "Famous people",
+  "options": [
+   "Mozart",
+   "Bach",
+   "Chopin",
+   "Beethoven"
+  ],
+  "correct_index": 3,
+  "media_id": "18139470097744990"
+ },
+ {
+  "lang": "bg",
+  "question": "Научното име на бактерията в киселото мляко съдържа името на държава. Коя е тя?",
+  "topic": "Изобретения и открития",
+  "options": [
+   "Гърция",
+   "Турция",
+   "Сърбия",
+   "България"
+  ],
+  "correct_index": 3,
+  "media_id": "18114898903908678"
  }
 ]

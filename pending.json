@@ -1,50 +1,50 @@
 [
  {
   "lang": "en",
-  "theme": "teal",
-  "topic": "Food and origins",
-  "question": "Curries and Thai dishes are famous for their heat, but chili peppers first grew in which part of the world?",
+  "theme": "red",
+  "topic": "Famous people",
+  "question": "Which famous composer kept writing music after going almost completely deaf?",
   "options": [
-   "West Africa",
-   "South Asia",
-   "The Americas",
-   "Southeast Asia"
+   "Mozart",
+   "Bach",
+   "Chopin",
+   "Beethoven"
   ],
-  "correct_index": 2,
-  "intro": "Let's talk about the heat in your favorite takeaway. Where it came from might surprise you.",
-  "context": "For centuries, many cooks relied on black pepper to add a kick to their food. Then a new ingredient arrived by ship, and menus changed surprisingly fast. Some dishes we call traditional are younger than you think.",
-  "fact": "The Americas. Chilies reached Asia with European traders in the 1500s, and cooks there were hooked fast.",
+  "correct_index": 3,
+  "intro": "Imagine being a musician and slowly losing your hearing. Now imagine carrying on anyway.",
+  "context": "This composer first noticed hearing problems in his late twenties. By his fifties, he could barely hear a thing. He still finished some of the most famous symphonies ever written.",
+  "fact": "Beethoven. At the Ninth Symphony premiere, he had to be turned around to see the crowd applauding.",
   "box_style": "filled",
   "hashtags": [
-   "#chilipeppers",
-   "#foodorigins",
-   "#spicyfood"
+   "#beethoven",
+   "#classicalmusic",
+   "#famouspeople"
   ],
-  "caption": "Curries and Thai dishes are famous for their heat, but chili peppers first grew in which part of the world?\n\nLet's talk about the heat in your favorite takeaway. Where it came from might surprise you.\n\nWhat's your pick? Poll below 👇\n\n#chilipeppers #foodorigins #spicyfood #didyouknow #dailyquiz",
-  "media_id": "18364834429218085"
+  "caption": "Imagine being a musician and slowly losing your hearing. Now imagine carrying on anyway.\n\nWhich famous composer kept writing music after going almost completely deaf?\n\nPoll's open. No googling!\n\n#beethoven #classicalmusic #famouspeople #trivia #didyouknow",
+  "media_id": "18139470097744990"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Спорт и световни рекорди",
-  "question": "От кой метал е направен основно златният медал на Олимпиадата?",
+  "topic": "Изобретения и открития",
+  "question": "Научното име на бактерията в киселото мляко съдържа името на държава. Коя е тя?",
   "options": [
-   "Злато",
-   "Сребро",
-   "Бронз",
-   "Мед"
+   "Гърция",
+   "Турция",
+   "Сърбия",
+   "България"
   ],
-  "correct_index": 1,
-  "intro": "Всеки спортист мечтае да го закачи на врата си. Но дали знаем какво точно носят победителите?",
-  "context": "Международният олимпийски комитет има строги правила за състава на медалите. Определено количество от един метал трябва да присъства задължително. Затова мнозина се изненадват, когато разберат какво държат шампионите.",
-  "fact": "Сребро! Златният медал е поне 92,5% сребро с около 6 г златно покритие отгоре.",
+  "correct_index": 3,
+  "intro": "Днес сме в кухнята, при една напълно обикновена закуска. Зад нея стои цяло научно откритие.",
+  "context": "През 1905 г. млад студент по медицина в Женева разглежда под микроскоп проба кисело мляко. Така открива бактерията, която го прави кисело. После името ѝ влиза във всички учебници по света.",
+  "fact": "България! Стамен Григоров я открива през 1905 г., затова е Lactobacillus bulgaricus.",
   "box_style": "filled",
   "hashtags": [
-   "#олимпиада",
-   "#спортнатрива",
-   "#медали"
+   "#киселомляко",
+   "#стамеngригоров",
+   "#открития"
   ],
-  "caption": "Всеки спортист мечтае да го закачи на врата си. Но дали знаем какво точно носят победителите?\n\nОт кой метал е направен основно златният медал на Олимпиадата?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#олимпиада #спортнатрива #медали #знаешличе #общакултура",
-  "media_id": "18105412616089216"
+  "caption": "Днес сме в кухнята, при една напълно обикновена закуска. Зад нея стои цяло научно откритие.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#киселомляко #стамеngригоров #открития #общакултура #знаешличе",
+  "media_id": "18114898903908678"
  }
 ]
