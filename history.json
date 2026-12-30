@@ -787,5 +787,31 @@
   "correct_index": 3,
   "media_id": null,
   "reel_id": "18026220770975812"
+ },
+ {
+  "lang": "en",
+  "question": "What is the minimum number of touches on its inner hairs that makes a Venus flytrap snap shut?",
+  "topic": "Plants and nature",
+  "options": [
+   "Two",
+   "Five",
+   "One",
+   "Ten"
+  ],
+  "correct_index": 0,
+  "media_id": "18422579038093870"
+ },
+ {
+  "lang": "bg",
+  "question": "Кой метал е течен при стайна температура?",
+  "topic": "Ежедневна наука",
+  "options": [
+   "Живак",
+   "Олово",
+   "Калай",
+   "Цинк"
+  ],
+  "correct_index": 0,
+  "media_id": "18042631412662330"
  }
 ]

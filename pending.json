@@ -1,50 +1,50 @@
 [
  {
   "lang": "en",
-  "theme": "red",
-  "topic": "Famous people",
-  "question": "Which famous composer kept writing music after going almost completely deaf?",
+  "theme": "teal",
+  "topic": "Plants and nature",
+  "question": "What is the minimum number of touches on its inner hairs that makes a Venus flytrap snap shut?",
   "options": [
-   "Mozart",
-   "Bach",
-   "Chopin",
-   "Beethoven"
+   "Two",
+   "Five",
+   "One",
+   "Ten"
   ],
-  "correct_index": 3,
-  "intro": "Imagine being a musician and slowly losing your hearing. Now imagine carrying on anyway.",
-  "context": "This composer first noticed hearing problems in his late twenties. By his fifties, he could barely hear a thing. He still finished some of the most famous symphonies ever written.",
-  "fact": "Beethoven. At the Ninth Symphony premiere, he had to be turned around to see the crowd applauding.",
+  "correct_index": 0,
+  "intro": "Plants can be pretty sharp when they want to be. This one has a very picky way of deciding when to bite.",
+  "context": "A Venus flytrap has tiny trigger hairs inside each trap. It can't afford to waste energy on false alarms. Rain, wind and falling bits of leaf touch it all day long.",
+  "fact": "Two. Touches within about 20 seconds tell it a bug is there, not just rain or a falling leaf.",
   "box_style": "filled",
   "hashtags": [
-   "#beethoven",
-   "#classicalmusic",
-   "#famouspeople"
+   "#venusflytrap",
+   "#carnivorousplants",
+   "#plantfacts"
   ],
-  "caption": "Imagine being a musician and slowly losing your hearing. Now imagine carrying on anyway.\n\nWhich famous composer kept writing music after going almost completely deaf?\n\nPoll's open. No googling!\n\n#beethoven #classicalmusic #famouspeople #trivia #didyouknow",
-  "media_id": "18139470097744990"
+  "caption": "Plants can be pretty sharp when they want to be. This one has a very picky way of deciding when to bite.\n\nPick one. Answer is in tomorrow's Story.\n\n#venusflytrap #carnivorousplants #plantfacts #quiz #trivia",
+  "media_id": "18422579038093870"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Изобретения и открития",
-  "question": "Научното име на бактерията в киселото мляко съдържа името на държава. Коя е тя?",
+  "topic": "Ежедневна наука",
+  "question": "Кой метал е течен при стайна температура?",
   "options": [
-   "Гърция",
-   "Турция",
-   "Сърбия",
-   "България"
+   "Живак",
+   "Олово",
+   "Калай",
+   "Цинк"
   ],
-  "correct_index": 3,
-  "intro": "Днес сме в кухнята, при една напълно обикновена закуска. Зад нея стои цяло научно откритие.",
-  "context": "През 1905 г. млад студент по медицина в Женева разглежда под микроскоп проба кисело мляко. Така открива бактерията, която го прави кисело. После името ѝ влиза във всички учебници по света.",
-  "fact": "България! Стамен Григоров я открива през 1905 г., затова е Lactobacillus bulgaricus.",
-  "box_style": "filled",
+  "correct_index": 0,
+  "intro": "Металите са корави момчета. Но един от тях не се държи като останалите и не му пука.",
+  "context": "Повечето метали са твърди като камък и трябва да ги нагрееш в пещ, за да потекат. Железен прът в чашата с чай не се разтапя, колкото и да чакаш. Само един метал си позволява да бъде течност в обикновена стая.",
+  "fact": "Живакът. Замръзва чак при около минус 39 градуса, затова са го ползвали в термометрите.",
+  "box_style": "outline",
   "hashtags": [
-   "#киселомляко",
-   "#стамеngригоров",
-   "#открития"
+   "#живак",
+   "#наукавежедневието",
+   "#общокултура"
   ],
-  "caption": "Днес сме в кухнята, при една напълно обикновена закуска. Зад нея стои цяло научно откритие.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#киселомляко #стамеngригоров #открития #общакултура #знаешличе",
-  "media_id": "18114898903908678"
+  "caption": "Металите са корави момчета. Но един от тях не се държи като останалите и не му пука.\n\nКой метал е течен при стайна температура?\n\nИзбери един. Отговорът е в утрешното Story.\n\n#живак #наукавежедневието #общокултура #quiz #любопитно",
+  "media_id": "18042631412662330"
  }
 ]
