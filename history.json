@@ -867,5 +867,33 @@
   ],
   "correct_index": 2,
   "media_id": "18126469112321081"
+ },
+ {
+  "lang": "en",
+  "question": "Which planet was first found on paper, using maths, before anyone spotted it through a telescope?",
+  "topic": "Space and planets",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "correct_index": 3,
+  "media_id": null,
+  "reel_id": "18035424410693355"
+ },
+ {
+  "lang": "en",
+  "question": "Roughly how many times hotter than the surface of the Sun is a bolt of lightning?",
+  "topic": "Extreme weather",
+  "options": [
+   "About 5 times",
+   "About 20 times",
+   "About 100 times",
+   "About 2 times"
+  ],
+  "correct_index": 0,
+  "media_id": null,
+  "reel_id": "18065871119804156"
  }
 ]
