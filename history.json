@@ -841,5 +841,31 @@
   "correct_index": 1,
   "media_id": null,
   "reel_id": "18159979276535289"
+ },
+ {
+  "lang": "en",
+  "question": "Coffee is grown all over the world, but the coffee plant first grew wild in which country?",
+  "topic": "Food and origins",
+  "options": [
+   "Colombia",
+   "Indonesia",
+   "Ethiopia",
+   "Brazil"
+  ],
+  "correct_index": 2,
+  "media_id": "17921354784570017"
+ },
+ {
+  "lang": "bg",
+  "question": "Коя част от лютата чушка съдържа най-много лютивина?",
+  "topic": "Ежедневна наука",
+  "options": [
+   "Външната кожа",
+   "Дръжката",
+   "Бялата вътрешна ципа",
+   "Семките"
+  ],
+  "correct_index": 2,
+  "media_id": "18126469112321081"
  }
 ]

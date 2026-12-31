@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Plants and nature",
-  "question": "What is the minimum number of touches on its inner hairs that makes a Venus flytrap snap shut?",
+  "topic": "Food and origins",
+  "question": "Coffee is grown all over the world, but the coffee plant first grew wild in which country?",
   "options": [
-   "Two",
-   "Five",
-   "One",
-   "Ten"
+   "Colombia",
+   "Indonesia",
+   "Ethiopia",
+   "Brazil"
   ],
-  "correct_index": 0,
-  "intro": "Plants can be pretty sharp when they want to be. This one has a very picky way of deciding when to bite.",
-  "context": "A Venus flytrap has tiny trigger hairs inside each trap. It can't afford to waste energy on false alarms. Rain, wind and falling bits of leaf touch it all day long.",
-  "fact": "Two. Touches within about 20 seconds tell it a bug is there, not just rain or a falling leaf.",
-  "box_style": "filled",
+  "correct_index": 2,
+  "intro": "Be honest, how many coffees have you had today? Let's find out where your morning cup really began.",
+  "context": "Brazil grows more coffee than anyone else, but the plant was not born there. It only arrived centuries after people first discovered it. An old legend says a goat herder spotted his goats acting very lively after snacking on red berries.",
+  "fact": "Ethiopia. Legend says a goat herder noticed his goats dancing after eating the berries.",
+  "box_style": "outline",
   "hashtags": [
-   "#venusflytrap",
-   "#carnivorousplants",
-   "#plantfacts"
+   "#coffeehistory",
+   "#foodorigins",
+   "#triviaquiz"
   ],
-  "caption": "Plants can be pretty sharp when they want to be. This one has a very picky way of deciding when to bite.\n\nPick one. Answer is in tomorrow's Story.\n\n#venusflytrap #carnivorousplants #plantfacts #quiz #trivia",
-  "media_id": "18422579038093870"
+  "caption": "Coffee is grown all over the world, but the coffee plant first grew wild in which country?\n\nBe honest, how many coffees have you had today? Let's find out where your morning cup really began.\n\nPoll's open. No googling!\n\n#coffeehistory #foodorigins #triviaquiz #trivia #quiz",
+  "media_id": "17921354784570017"
  },
  {
   "lang": "bg",
   "theme": "teal",
   "topic": "Ежедневна наука",
-  "question": "Кой метал е течен при стайна температура?",
+  "question": "Коя част от лютата чушка съдържа най-много лютивина?",
   "options": [
-   "Живак",
-   "Олово",
-   "Калай",
-   "Цинк"
+   "Външната кожа",
+   "Дръжката",
+   "Бялата вътрешна ципа",
+   "Семките"
   ],
-  "correct_index": 0,
-  "intro": "Металите са корави момчета. Но един от тях не се държи като останалите и не му пука.",
-  "context": "Повечето метали са твърди като камък и трябва да ги нагрееш в пещ, за да потекат. Железен прът в чашата с чай не се разтапя, колкото и да чакаш. Само един метал си позволява да бъде течност в обикновена стая.",
-  "fact": "Живакът. Замръзва чак при около минус 39 градуса, затова са го ползвали в термометрите.",
-  "box_style": "outline",
+  "correct_index": 2,
+  "intro": "Който е режал люти чушки без ръкавици, знае как свършва историята: с ръце, които горят цял час. Ето един въпрос, който ще ви накара да погледнете чушката по-внимателно.",
+  "context": "Лютивината идва от вещество, което се нарича капсаицин. Растението го пази като защита срещу бозайниците, които биха го изяли. Птиците не усещат нищо и разнасят семената му навсякъде.",
+  "fact": "Бялата ципа, на която седят семките, е най-лютива. Семките само се цапат с нейния капсаицин.",
+  "box_style": "filled",
   "hashtags": [
-   "#живак",
-   "#наукавежедневието",
-   "#общокултура"
+   "#лютачушка",
+   "#капсаицин",
+   "#ежедневнанаука"
   ],
-  "caption": "Металите са корави момчета. Но един от тях не се държи като останалите и не му пука.\n\nКой метал е течен при стайна температура?\n\nИзбери един. Отговорът е в утрешното Story.\n\n#живак #наукавежедневието #общокултура #quiz #любопитно",
-  "media_id": "18042631412662330"
+  "caption": "Който е режал люти чушки без ръкавици, знае как свършва историята: с ръце, които горят цял час. Ето един въпрос, който ще ви накара да погледнете чушката по-внимателно.\n\nАнкетата е отворена. Без Google!\n\n#лютачушка #капсаицин #ежедневнанаука #quiz #знаешличе",
+  "media_id": "18126469112321081"
  }
 ]
