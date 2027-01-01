@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Food and origins",
-  "question": "Coffee is grown all over the world, but the coffee plant first grew wild in which country?",
+  "topic": "Amazing nature",
+  "question": "Which animal is the largest known to have ever lived on Earth?",
   "options": [
-   "Colombia",
-   "Indonesia",
-   "Ethiopia",
-   "Brazil"
+   "Blue whale",
+   "Giant squid",
+   "Whale shark",
+   "African elephant"
   ],
-  "correct_index": 2,
-  "intro": "Be honest, how many coffees have you had today? Let's find out where your morning cup really began.",
-  "context": "Brazil grows more coffee than anyone else, but the plant was not born there. It only arrived centuries after people first discovered it. An old legend says a goat herder spotted his goats acting very lively after snacking on red berries.",
-  "fact": "Ethiopia. Legend says a goat herder noticed his goats dancing after eating the berries.",
+  "correct_index": 0,
+  "intro": "Let's start with a big one, friends. Literally.",
+  "context": "Dinosaurs get most of the size bragging rights, and their giant bones fill museums everywhere. Some were truly enormous. But the all-time record holder might not be who you expect.",
+  "fact": "Blue whale. Up to 30 metres long, longer than two buses parked nose to tail.",
   "box_style": "outline",
   "hashtags": [
-   "#coffeehistory",
-   "#foodorigins",
-   "#triviaquiz"
+   "#bluewhale",
+   "#amazingnature",
+   "#animalfacts"
   ],
-  "caption": "Coffee is grown all over the world, but the coffee plant first grew wild in which country?\n\nBe honest, how many coffees have you had today? Let's find out where your morning cup really began.\n\nPoll's open. No googling!\n\n#coffeehistory #foodorigins #triviaquiz #trivia #quiz",
-  "media_id": "17921354784570017"
+  "caption": "Which animal is the largest known to have ever lived on Earth?\n\nLet's start with a big one, friends. Literally.\n\nWhat's your pick? Poll below 👇\n\n#bluewhale #amazingnature #animalfacts #generalknowledge #dailyquiz",
+  "media_id": "17966987745269526"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Ежедневна наука",
-  "question": "Коя част от лютата чушка съдържа най-много лютивина?",
+  "topic": "Животни и дива природа",
+  "question": "Колко месеца продължава бременността при слоновете?",
   "options": [
-   "Външната кожа",
-   "Дръжката",
-   "Бялата вътрешна ципа",
-   "Семките"
+   "22 месеца",
+   "10 месеца",
+   "30 месеца",
+   "14 месеца"
   ],
-  "correct_index": 2,
-  "intro": "Който е режал люти чушки без ръкавици, знае как свършва историята: с ръце, които горят цял час. Ето един въпрос, който ще ви накара да погледнете чушката по-внимателно.",
-  "context": "Лютивината идва от вещество, което се нарича капсаицин. Растението го пази като защита срещу бозайниците, които биха го изяли. Птиците не усещат нищо и разнасят семената му навсякъде.",
-  "fact": "Бялата ципа, на която седят семките, е най-лютива. Семките само се цапат с нейния капсаицин.",
-  "box_style": "filled",
+  "correct_index": 0,
+  "intro": "Слоновете не бързат за нищо. Дори когато става дума да дойдат на бял свят.",
+  "context": "При човека бременността е около девет месеца. При мишката е малко над три седмици. Всеки вид си има свой ритъм и при едни той е доста по-бавен, отколкото очакваш.",
+  "fact": "22 месеца. Това е почти две години и е най-дългата бременност сред животните на сушата.",
+  "box_style": "outline",
   "hashtags": [
-   "#лютачушка",
-   "#капсаицин",
-   "#ежедневнанаука"
+   "#слонове",
+   "#животни",
+   "#дивапророда"
   ],
-  "caption": "Който е режал люти чушки без ръкавици, знае как свършва историята: с ръце, които горят цял час. Ето един въпрос, който ще ви накара да погледнете чушката по-внимателно.\n\nАнкетата е отворена. Без Google!\n\n#лютачушка #капсаицин #ежедневнанаука #quiz #знаешличе",
-  "media_id": "18126469112321081"
+  "caption": "Слоновете не бързат за нищо. Дори когато става дума да дойдат на бял свят.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#слонове #животни #дивапророда #quiz #викторина",
+  "media_id": "18124780286156784"
  }
 ]

@@ -895,5 +895,31 @@
   "correct_index": 0,
   "media_id": null,
   "reel_id": "18065871119804156"
+ },
+ {
+  "lang": "en",
+  "question": "Which animal is the largest known to have ever lived on Earth?",
+  "topic": "Amazing nature",
+  "options": [
+   "Blue whale",
+   "Giant squid",
+   "Whale shark",
+   "African elephant"
+  ],
+  "correct_index": 0,
+  "media_id": "17966987745269526"
+ },
+ {
+  "lang": "bg",
+  "question": "Колко месеца продължава бременността при слоновете?",
+  "topic": "Животни и дива природа",
+  "options": [
+   "22 месеца",
+   "10 месеца",
+   "30 месеца",
+   "14 месеца"
+  ],
+  "correct_index": 0,
+  "media_id": "18124780286156784"
  }
 ]
