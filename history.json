@@ -921,5 +921,33 @@
   ],
   "correct_index": 0,
   "media_id": "18124780286156784"
+ },
+ {
+  "lang": "en",
+  "question": "What actually causes the northern lights to glow in the night sky?",
+  "topic": "Mysteries of the natural world",
+  "options": [
+   "Particles from the Sun",
+   "Sunlight off polar ice",
+   "Heat from Earth's core",
+   "Moonlight on clouds"
+  ],
+  "correct_index": 0,
+  "media_id": null,
+  "reel_id": "18409485067207002"
+ },
+ {
+  "lang": "en",
+  "question": "Why do we always see the same side of the Moon from Earth?",
+  "topic": "Space and planets",
+  "options": [
+   "Earth blocks the light",
+   "The Sun holds it still",
+   "Its spin matches orbit",
+   "It never rotates"
+  ],
+  "correct_index": 2,
+  "media_id": null,
+  "reel_id": "18100287263169364"
  }
 ]
