@@ -2,49 +2,49 @@
  {
   "lang": "en",
   "theme": "teal",
-  "topic": "Amazing nature",
-  "question": "Which animal is the largest known to have ever lived on Earth?",
+  "topic": "Sports and world records",
+  "question": "Usain Bolt set the men's 100 metres world record in 2009. What was his time?",
   "options": [
-   "Blue whale",
-   "Giant squid",
-   "Whale shark",
-   "African elephant"
+   "9.79 seconds",
+   "9.48 seconds",
+   "9.58 seconds",
+   "9.69 seconds"
   ],
-  "correct_index": 0,
-  "intro": "Let's start with a big one, friends. Literally.",
-  "context": "Dinosaurs get most of the size bragging rights, and their giant bones fill museums everywhere. Some were truly enormous. But the all-time record holder might not be who you expect.",
-  "fact": "Blue whale. Up to 30 metres long, longer than two buses parked nose to tail.",
+  "correct_index": 2,
+  "intro": "Blink and you would miss this one. Let's talk about the fastest human sprint ever recorded.",
+  "context": "The record was set at the World Championships in Berlin. It still stands today, and nobody has come close in years. Most of us take longer than that to find our keys.",
+  "fact": "9.58 seconds. At his peak he hit about 45 km/h, as fast as a car in a city.",
   "box_style": "outline",
   "hashtags": [
-   "#bluewhale",
-   "#amazingnature",
-   "#animalfacts"
+   "#usainbolt",
+   "#worldrecords",
+   "#100metres"
   ],
-  "caption": "Which animal is the largest known to have ever lived on Earth?\n\nLet's start with a big one, friends. Literally.\n\nWhat's your pick? Poll below 👇\n\n#bluewhale #amazingnature #animalfacts #generalknowledge #dailyquiz",
-  "media_id": "17966987745269526"
+  "caption": "Blink and you would miss this one. Let's talk about the fastest human sprint ever recorded.\n\nUsain Bolt set the men's 100 metres world record in 2009. What was his time?\n\nWhat's your pick? Poll below 👇\n\n#usainbolt #worldrecords #100metres #dailyquiz #generalknowledge",
+  "media_id": "17995562192872015"
  },
  {
   "lang": "bg",
   "theme": "teal",
-  "topic": "Животни и дива природа",
-  "question": "Колко месеца продължава бременността при слоновете?",
+  "topic": "Древни цивилизации",
+  "question": "Кой всъщност е построил Голямата пирамида в Гиза?",
   "options": [
-   "22 месеца",
-   "10 месеца",
-   "30 месеца",
-   "14 месеца"
+   "Пленници от война",
+   "Еврейски роби",
+   "Чужди наемници",
+   "Египетски работници"
   ],
-  "correct_index": 0,
-  "intro": "Слоновете не бързат за нищо. Дори когато става дума да дойдат на бял свят.",
-  "context": "При човека бременността е около девет месеца. При мишката е малко над три седмици. Всеки вид си има свой ритъм и при едни той е доста по-бавен, отколкото очакваш.",
-  "fact": "22 месеца. Това е почти две години и е най-дългата бременност сред животните на сушата.",
+  "correct_index": 3,
+  "intro": "Всички сме гледали филми с камшици и хиляди изтощени роби. Време е да проверим колко от това е истина.",
+  "context": "Голямата пирамида е строена преди около 4500 години и се състои от над два милиона каменни блока. Близо до нея археолозите открили селище с пекарни, пивоварни и гробове на строителите. Те разказват съвсем различна история от филмовата.",
+  "fact": "Египетски работници. Живеели в селище до пирамидата и получавали хляб, бира и месо.",
   "box_style": "outline",
   "hashtags": [
-   "#слонове",
-   "#животни",
-   "#дивапророда"
+   "#древенегипет",
+   "#пирамидите",
+   "#общакултура"
   ],
-  "caption": "Слоновете не бързат за нищо. Дори когато става дума да дойдат на бял свят.\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#слонове #животни #дивапророда #quiz #викторина",
-  "media_id": "18124780286156784"
+  "caption": "Всички сме гледали филми с камшици и хиляди изтощени роби. Време е да проверим колко от това е истина.\n\nКой всъщност е построил Голямата пирамида в Гиза?\n\nКой е твоят избор? Анкетата е отдолу 👇\n\n#древенегипет #пирамидите #общакултура #любопитно #знаешличе",
+  "media_id": "18137825701700563"
  }
 ]
